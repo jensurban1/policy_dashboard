@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T11:26:19.599499+09:00",
+  "updated_at": "2026-11-29T09:59:33.837742+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -158,52 +158,52 @@
           "title": "[표지] 2026년 11월 \"갯골의 아침(경기 시흥시)\" (제13회 아름다운 우리 국토 사진공모전 수상작)",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986556",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가?]",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986557",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[목차] 2026년 11월",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986576",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[국토시론] 이동권과 끊김 없는 이동",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986596",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 1] 교통약자 이동편의 정책의 현주소: 시설 중심 평가의 한계와 통행사슬의 공백",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986616",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 2] 저상버스 정책, 도입에서 이용으로: 보급률 너머의 과제",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986636",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 3] 철도 역사에서의 이동: 교통약자의 접근과 환승의 연속성",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986656",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 5] 비도시지역 고령자의 이동: 자립형 이동을 중심으로",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986657",
           "date": "통권541호 (2026. 11.)",
-          "is_new": true
+          "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "nars_report": {
       "name": "연구보고서",
@@ -247,7 +247,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "nars_research": {
       "name": "정책연구용역",
@@ -291,7 +291,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "seoul_press": {
       "name": "보도자료",
@@ -303,28 +303,28 @@
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471267",
           "date": "2026-11-28",
           "dept": "보건환경연구원",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공) 서울시, 27일 20시 기준 초미세먼지[PM-2.5] 주의보 발령",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471265",
           "date": "2026-11-27",
           "dept": "보건환경연구원",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고15시) 서울시, 기술개발 성공기업 사업화 문턱 낮춘다…보증한도 최대 100억 원으로 확대",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471206",
           "date": "2026-11-27",
           "dept": "경제정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 27일(금) 7학년 교실 졸업식 참석 및 웰니스 라운지 ‘다감’ 현장방문",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471200",
           "date": "2026-11-27",
           "dept": "언론담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울미래인재재단, AI 미래인재 1년 연구성과 한자리에 모은다",
@@ -649,7 +649,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -762,7 +762,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "ntfc": {
       "name": "결정고시(안)",
@@ -1010,13 +1010,13 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-11-28"
+      "crawled_at": "2026-11-29"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-11-28",
+      "crawled_at": "2026-11-29",
       "items": [
         {
           "title": "신촌지역 마포4구역 및 신촌지역 마포4구역 9지구 도시정비형 재개발사업 정비구역 및 정비계획 결정(변경)(안) 재공람공고",
@@ -1168,7 +1168,7 @@
           "date": "2026-11-27",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "금천 아이사랑홈 건설사업(공공주택건설사업)에 따른 도시관리계획 결정(변경)(안)에 대한 주민 의견청취 공고",
@@ -1230,14 +1230,6 @@
           "title": "새절2역세권(신사동) 장기전세주택 도시정비형 재개발사업 정비계획 결정 및 정비구역 지정(안)에 대한 공람 공고(재)",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11380ANN202611060003&projCode=11380PPL202611060005&searchGubun=ing",
           "date": "2026-11-06",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "오장동 도시정비형 재개발사업 정비구역 지정 및 정비계획(안) (오장동 지구단위계획 및 구역(안) 신설포함)결정을 위한 재공람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202610300002&projCode=11140PPL202610300010&searchGubun=ing",
-          "date": "2026-10-30",
           "end_date": "",
           "gu": "",
           "is_new": false
@@ -1386,7 +1378,7 @@
             "date": "2026-11-27",
             "end_date": "",
             "gu": "노원구",
-            "is_new": true
+            "is_new": false
           }
         ],
         "11320": [
@@ -1557,14 +1549,6 @@
             "end_date": "",
             "gu": "중구",
             "is_new": false
-          },
-          {
-            "title": "오장동 도시정비형 재개발사업 정비구역 지정 및 정비계획(안) (오장동 지구단위계획 및 구역(안) 신설포함)결정을 위한 재공람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202610300002&projCode=11140PPL202610300010&searchGubun=ing",
-            "date": "2026-10-30",
-            "end_date": "",
-            "gu": "중구",
-            "is_new": false
           }
         ],
         "11260": []
@@ -1720,7 +1704,7 @@
           "date": "2026-11-27",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "금천 아이사랑홈 건설사업(공공주택건설사업)에 따른 도시관리계획 결정(변경)(안)에 대한 주민 의견청취 공고",
@@ -1782,14 +1766,6 @@
           "title": "새절2역세권(신사동) 장기전세주택 도시정비형 재개발사업 정비계획 결정 및 정비구역 지정(안)에 대한 공람 공고(재)",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11380ANN202611060003&projCode=11380PPL202611060005&searchGubun=ing",
           "date": "2026-11-06",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "오장동 도시정비형 재개발사업 정비구역 지정 및 정비계획(안) (오장동 지구단위계획 및 구역(안) 신설포함)결정을 위한 재공람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202610300002&projCode=11140PPL202610300010&searchGubun=ing",
-          "date": "2026-10-30",
           "end_date": "",
           "gu": "",
           "is_new": false
