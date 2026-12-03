@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T00:53:15.043853+09:00",
+  "updated_at": "2026-12-04T05:35:26.282431+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -203,7 +203,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "nars_report": {
       "name": "연구보고서",
@@ -211,16 +211,22 @@
       "list_url": "https://www.nars.go.kr/report/list.do?cmsCode=CM0043",
       "items": [
         {
+          "title": "국민주권 실현을 위한 국회 청원심사, 어떻게 개선할 것인가?",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=49979",
+          "date": "2026-12-03",
+          "is_new": true
+        },
+        {
           "title": "AI 돌봄기술, 어떻게 지속가능한 돌봄체계로 연결할 것인가?",
           "url": "https://www.nars.go.kr/report/view.do?nttId=49956",
           "date": "2026-12-02",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "기후위기 시대, 국가유산보호 정책은 어떻게 달라져야 하나  EU·영국·일본 사례로 본 정책 변화 방향",
           "url": "https://www.nars.go.kr/report/view.do?nttId=49963",
           "date": "2026-12-02",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "조립하고 움직이는 의료시설, 의료취약지에서 활용하려면?",
@@ -239,15 +245,9 @@
           "url": "https://www.nars.go.kr/report/view.do?nttId=49912",
           "date": "2026-11-29",
           "is_new": false
-        },
-        {
-          "title": "거부권과 견제 사이, 트럼프 행정부 후반기 전망: 2026년 미국 중간선거 결과와 대미 의회외교 강화 등 정책적 함의",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=49903",
-          "date": "2026-11-26",
-          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "nars_research": {
       "name": "정책연구용역",
@@ -291,7 +291,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "seoul_press": {
       "name": "보도자료",
@@ -299,95 +299,186 @@
       "list_url": "https://www.seoul.go.kr/news/news_report.do",
       "items": [
         {
+          "title": "서울 특사경 수사력 도약의 장… 서울시 최초“특사경 역량강화의 날” 개최",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471584",
+          "date": "2026-12-03",
+          "dept": "경제수사과",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고10시30분)(석간) 서울시, 아파트 경비노동자 쉴 권리 지킨다…휴게시설 개선 지원 확대",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471563",
+          "date": "2026-12-03",
+          "dept": "노동정책과",
+          "is_new": true
+        },
+        {
+          "title": "서울시, 마라톤 교통관리 원점에서 다시 짠다… 내년 교통통제 도심 대회 14개→8개",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471538",
+          "date": "2026-12-03",
+          "dept": "체육진흥과",
+          "is_new": true
+        },
+        {
+          "title": "빛의 터널 걷고 광화문에 일렁이는 윤슬 만난다… '서울라이트 광화문' 11일 개막",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471529",
+          "date": "2026-12-03",
+          "dept": "도시경관담당관",
+          "is_new": true
+        },
+        {
+          "title": "서울시 홍보대사와 어린이가족이 함께 만드는 연말나눔의 기적…「2026 행복나눔 플리마켓-산타요정들의 나눔대작전」개최",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471527",
+          "date": "2026-12-03",
+          "dept": "홍보담당관",
+          "is_new": true
+        },
+        {
+          "title": "서울시, '공사비 닥터'로 공사비 합의 이끌어 내다…2곳 연내 착공 추진",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471526",
+          "date": "2026-12-03",
+          "dept": "주거정비과",
+          "is_new": true
+        },
+        {
+          "title": "서울런, 겨울방학 프로그램 8종 운영… 초등 문해력 성장 프로그램 첫선",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471525",
+          "date": "2026-12-03",
+          "dept": "교육지원정책과",
+          "is_new": true
+        },
+        {
+          "title": "고가 제조장비부터 일감까지 지원…서울시, 강북권 봉제업체 경쟁력 높인다",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471524",
+          "date": "2026-12-03",
+          "dept": "뷰티패션산업과",
+          "is_new": true
+        },
+        {
+          "title": "친구가 위험한 약물을 권한다면…서울시, 청소년 눈높이 마약 예방교육 추진",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471522",
+          "date": "2026-12-03",
+          "dept": "정신건강과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 조합설립인가 3일·조합설립 4개월 만에… 서울시, 정비사업 앞당긴 자치구·조합 첫 선정",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471521",
+          "date": "2026-12-03",
+          "dept": "주거정비과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울의 겨울 수놓을 15개 축제를 한 장에…서울축제지도 겨울편 발간",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471520",
+          "date": "2026-12-03",
+          "dept": "문화예술과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 듣는 120에서 발로 뛰는 120으로… 자치구 현장 방문 교육에 외부 강단에도 섰다",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471519",
+          "date": "2026-12-03",
+          "dept": "서울시120다산콜재단",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 외로움·고립·은둔 경험을 콘텐츠로, 청년 시민홍보단 '똑똑이' 활동 마무리",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471518",
+          "date": "2026-12-03",
+          "dept": "서울시복지재단",
+          "is_new": true
+        },
+        {
           "title": "(엠바고14시) 서울시, 안보포럼 개최… 유엔군사령관·6·25전쟁 참전 9개국과 한반도 안보협력 모색",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471499",
           "date": "2026-12-02",
           "dept": "민방위담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 2일(수) ‘2027 적십자사 서울지사 특별회비’ 전달",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471491",
           "date": "2026-12-02",
           "dept": "언론담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울 찾은 외국인 관광객 10개월 만에 역대 최대 1,480만 명… 소비액도 10조 원 눈앞",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471466",
           "date": "2026-12-02",
           "dept": "관광정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "밤에 일하는 엄빠 위한 '심야 아이돌봄' 내년부터 연중 운영…저소득가구 이용료 전액 지원",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471465",
           "date": "2026-12-02",
           "dept": "저출생담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "우리 동네 체력왕, 서울 최강에 도전하세요!…'서울 강철체력왕 선발대회' 개최",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471464",
           "date": "2026-12-02",
           "dept": "보건의료정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AI로 278만개 컬럼 분석...서울시, LLM기반 지자체 최초 기관 표준사전 제정",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471463",
           "date": "2026-12-02",
           "dept": "데이터전략과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울 한국춤 페스티벌 12월 7~8일 개최…남산 물들이는 우리춤 향연",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471462",
           "date": "2026-12-02",
           "dept": "문화예술과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) DDP 222m 외벽이 크리스마스 선물 상자로… '서울라이트DDP 2026 겨울' 17일 개막",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471444",
           "date": "2026-12-02",
           "dept": "서울디자인재단",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고10시)(석간) 서울시립 서서울미술관, 첫 뉴미디어 국제전 《셰자드 다우드 미래의 기억》 개최",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471443",
           "date": "2026-12-02",
           "dept": "시립미술관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울미래인재재단, 독립유공자 후손 등 장학생과 명동·을지로 독립운동 사적지 답사",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471442",
           "date": "2026-12-02",
           "dept": "서울미래인재재단",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울연구원, 지속가능한 서울을 위한 ESG 경영 실천 방향 모색",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471441",
           "date": "2026-12-02",
           "dept": "서울연구원",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시 한성백제박물관 청소년 특강에 320여 명 참여…세계 문화 접하며 진로 탐색",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471440",
           "date": "2026-12-02",
           "dept": "한성백제박물관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공)서울시장 사후동정 - 오세훈 시장, 1일(화) ‘2026 서울 명동 라이트 온(Light On)’ 행사 참석",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471456",
           "date": "2026-12-01",
           "dept": "언론담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 1일(화) ‘희망2027 나눔캠페인’ 출범식 참석",
@@ -478,7 +569,7 @@
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471376",
           "date": "2026-11-30",
           "dept": "도시철도과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공)서울시장 사후동정 - 오세훈 시장, 30일(월) 명지대서 ‘삶의 질 특별시 서울’ 특강",
@@ -556,100 +647,9 @@
           "date": "2026-11-30",
           "dept": "서울시복지재단",
           "is_new": false
-        },
-        {
-          "title": "(석간) 서울시, 용산·DDP·마곡 글로벌 투자유치 박차…국내외 투자자 300여 명 한자리에",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471251",
-          "date": "2026-11-30",
-          "dept": "금융투자과",
-          "is_new": false
-        },
-        {
-          "title": "(석간) 축구 다음은 배구! 서울시·GS칼텍스 서울Kixx 프로배구단, 다자녀 가족 100가구 초청",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471249",
-          "date": "2026-11-30",
-          "dept": "체육정책과",
-          "is_new": false
-        },
-        {
-          "title": "(석간) 서울시 1인가구의 일상 변화, 159편의 이야기로",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471248",
-          "date": "2026-11-30",
-          "dept": "1인가구지원과",
-          "is_new": false
-        },
-        {
-          "title": "(석간) “오늘의 손님은 당신입니다”딜쿠샤 개관 5주년 기념전시《딜쿠샤 앳 홈》개최",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471247",
-          "date": "2026-11-30",
-          "dept": "서울역사박물관",
-          "is_new": false
-        },
-        {
-          "title": "(석간) “첫눈 앞에선 누구나 설레는 아이처럼” 서울시, 겨울 정취 담은 서울꿈새김판 새단장",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471246",
-          "date": "2026-11-30",
-          "dept": "홍보담당관",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 서울동물원, 제3호 거점동물원 선정",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471296",
-          "date": "2026-11-29",
-          "dept": "서울대공원",
-          "is_new": false
-        },
-        {
-          "title": "서울광장 스케이트장 금·토요일 자정 넘어까지 즐긴다… 12월 18일 개장",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471245",
-          "date": "2026-11-29",
-          "dept": "체육정책과",
-          "is_new": false
-        },
-        {
-          "title": "치솟는 전월세 속 단비 된 서울시 주거비 지원…주거비 부담 큰 출산가구 40% 감소",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471243",
-          "date": "2026-11-29",
-          "dept": "저출생담당관",
-          "is_new": false
-        },
-        {
-          "title": "연말연시는“2026전시플랫폼×서울라이트 광화문 특별전시”와 함께… 12월 1일부터 미디어아트 플랫폼 5개소 겨울 전시 총 79점 공개",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471242",
-          "date": "2026-11-29",
-          "dept": "도시경관담당관",
-          "is_new": false
-        },
-        {
-          "title": "돌봄의 주인공 한자리에…‘제12회 좋은돌봄 서울한마당’ 열려",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471241",
-          "date": "2026-11-29",
-          "dept": "어르신지원과",
-          "is_new": false
-        },
-        {
-          "title": "서울영커리언스, 2027년 인턴십 함께할 기업 300곳 모집",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471235",
-          "date": "2026-11-29",
-          "dept": "청년정책담당관",
-          "is_new": false
-        },
-        {
-          "title": "K-바이오·K-뷰티 등 서울의 매력 알린 11명, 서울시 명예시민 됐다",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471229",
-          "date": "2026-11-29",
-          "dept": "도시외교담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 겨울철 미세먼지 줄이고 시민 건강 지킨다",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471227",
-          "date": "2026-11-29",
-          "dept": "대기정책과",
-          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -762,7 +762,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "ntfc": {
       "name": "결정고시(안)",
@@ -775,7 +775,7 @@
           "date": "2026-12-03",
           "gu": "서울특별시",
           "notice_no": "2026-681",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "성동자양빌라 소규모재건축정비사업 조합설립인가 및 지형도면 고시",
@@ -783,6 +783,14 @@
           "date": "2026-12-03",
           "gu": "성동구",
           "notice_no": "2026-158",
+          "is_new": false
+        },
+        {
+          "title": "도시관리계획(국제교류복합지구 지구단위계획 및 잠실 스포츠MICE 복합공간 특별계획구역 세부개발계획) 결정(변경) 및 지형도면 고시",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202609160009",
+          "date": "2026-12-03",
+          "gu": "서울특별시",
+          "notice_no": "2026-691",
           "is_new": true
         },
         {
@@ -791,7 +799,7 @@
           "date": "2026-12-03",
           "gu": "노원구",
           "notice_no": "2026-96",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(도시계획시설: 도로, 철도) 결정(변경) 및 지형도면 고시",
@@ -799,15 +807,15 @@
           "date": "2026-12-03",
           "gu": "동작구",
           "notice_no": "2026-159",
-          "is_new": true
+          "is_new": false
         },
         {
-          "title": "도시관리계획(도시계획시설:도로, 학교) 변경(경미한 변경) 결정 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11440NTC202612010006",
+          "title": "망우동 509번지 일대 소규모주택정비 관리계획(모아타운 관리계획) 승인 및 지형도면 고시",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11260NTC202612030004",
           "date": "2026-11-26",
-          "gu": "서울특별시",
-          "notice_no": "2026-190",
-          "is_new": false
+          "gu": "중랑구",
+          "notice_no": "2026-671",
+          "is_new": true
         },
         {
           "title": "답십리근린공원 조성계획(경미한 변경) 및 지형도면 고시",
@@ -815,7 +823,7 @@
           "date": "2026-11-26",
           "gu": "동대문구",
           "notice_no": "2026-659",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(태릉입구역 주변 지구단위계획구역 및 계획) 결정(변경) 및 지형도면 고시",
@@ -831,7 +839,7 @@
           "date": "2026-11-26",
           "gu": "서울특별시",
           "notice_no": "2026-670",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "봉은역사공원 조성계획결정(변경) 및 지형도면 고시",
@@ -839,7 +847,7 @@
           "date": "2026-11-26",
           "gu": "강남구",
           "notice_no": "2026-668",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "중곡1동 A구역 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정, 지구단위계획(구역) 결정 및 지형도면 고시",
@@ -855,7 +863,7 @@
           "date": "2026-11-26",
           "gu": "서울특별시",
           "notice_no": "2026-641",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "신금호2역세권(금호동2가 421-1번지 일원) 장기전세주택  도시정비형 재개발사업 정비계획 결정 및 정비구역 지정지형도면 고시",
@@ -871,6 +879,14 @@
           "date": "2026-11-26",
           "gu": "서울특별시",
           "notice_no": "2026-667",
+          "is_new": false
+        },
+        {
+          "title": "도시관리계획(도시계획시설:도로, 학교) 변경(경미한 변경) 결정 고시",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11440NTC202612010006",
+          "date": "2026-11-26",
+          "gu": "서울특별시",
+          "notice_no": "2026-190",
           "is_new": false
         },
         {
@@ -903,7 +919,7 @@
           "date": "2026-11-19",
           "gu": "서울특별시",
           "notice_no": "2026-176",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "개발행위허가 제한지역 지정 및 지형도면 고시",
@@ -925,7 +941,7 @@
           "title": "망우1구역 공공재건축사업 정비계획 변경(경미한 변경) 결정, 지구단위계획(변경) 결정 및 지형도면 고시",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11260NTC202611300004",
           "date": "2026-11-19",
-          "gu": "중랑구",
+          "gu": "서울특별시",
           "notice_no": "2026-131",
           "is_new": false
         },
@@ -951,22 +967,6 @@
           "date": "2026-11-12",
           "gu": "서울특별시",
           "notice_no": "2026-148",
-          "is_new": false
-        },
-        {
-          "title": "반도아파트 재건축사업 정비구역 지정 및 정비계획 결정, 서빙고아파트지구 지구단위계획구역 지정 및 지구단위계획 결정(변경)지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202611230004",
-          "date": "2026-11-12",
-          "gu": "서울특별시",
-          "notice_no": "2026-653",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(구로역 및 신도림역세권 지구단위계획) 결정(변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11530NTC202605280002",
-          "date": "2026-11-12",
-          "gu": "서울특별시",
-          "notice_no": "2026-169",
           "is_new": false
         },
         {
@@ -1007,21 +1007,29 @@
           "date": "2026-11-12",
           "gu": "성동구",
           "notice_no": "2026-147",
-          "is_new": true
+          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-03"
+      "crawled_at": "2026-12-04"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-12-03",
+      "crawled_at": "2026-12-04",
       "items": [
         {
-          "title": "도시관리계획(도시계획시설: 철도, 녹지, 도로) 결정(변경)(안) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202611300001&projCode=11230PPL202607310001&searchGubun=ing",
-          "date": "2026-11-30",
+          "title": "청파동1가 97-35번지 일대 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정(안) 공람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11170ANN202612020001&projCode=11170PPL202612020014&searchGubun=ing",
+          "date": "2026-12-02",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
+        {
+          "title": "도시관리계획(세종로 지구단위계획) 결정(변경)(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202612030001&projCode=11000PPL202612010001&searchGubun=ing",
+          "date": "2026-12-03",
           "end_date": "",
           "gu": "",
           "is_new": true
@@ -1032,7 +1040,7 @@
           "date": "2026-11-30",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(역삼동 653-4 지구단위계획) 결정(변경)(안)",
@@ -1040,7 +1048,7 @@
           "date": "2026-12-02",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획, 목동CBS부지 특별계획구역 세부개발계획) 결정(변경)(안) 재열람공고",
@@ -1048,12 +1056,36 @@
           "date": "2026-12-01",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
           "date": "2026-11-29",
+          "end_date": "",
+          "gu": "",
+          "is_new": false
+        },
+        {
+          "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+          "date": "2026-12-03",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
+        {
+          "title": "도시관리계획(도시계획시설: 철도, 녹지, 도로) 결정(변경)(안) 재열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202611300001&projCode=11230PPL202607310001&searchGubun=ing",
+          "date": "2026-11-30",
+          "end_date": "",
+          "gu": "",
+          "is_new": false
+        },
+        {
+          "title": "도시관리계획(신대방역 주변 지구단위계획구역 및 계획)결정(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11620ANN202612030001&projCode=11620PPL202612030001&searchGubun=ing",
+          "date": "2026-12-03",
           "end_date": "",
           "gu": "",
           "is_new": true
@@ -1123,24 +1155,8 @@
           "is_new": false
         },
         {
-          "title": "전농제12재정비촉진구역 주택정비형 재개발사업  공원조성계획(최초) 결정 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202612010001&projCode=11230PPL202612010007&searchGubun=ing",
-          "date": "2026-12-01",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "망원동 416-53번지 일대 주택정비형 재개발사업 정비계획 수립 및 정비구역 지정(안)에 대한 공람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11440ANN202611180001&projCode=11440PPL202611180007&searchGubun=ing",
-          "date": "2026-11-18",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획[고덕택지(명일동 상업용지) 지구단위계획] 결정(변경)(안) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611180002&projCode=11740PPL202611180012&searchGubun=ing",
+          "title": "도시관리계획[장지택지개발사업지구 지구단위계획 결정(변경), 장지동 848 특별계획구역 지정 및 세부개발계획] 결정(변경)(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611180001&projCode=11000PPL202611180011&searchGubun=ing",
           "date": "2026-11-18",
           "end_date": "",
           "gu": "",
@@ -1155,84 +1171,12 @@
           "is_new": false
         },
         {
-          "title": "도시계획시설(송현문화공원) 조성계획 결정(최초) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611190001&projCode=11000PPL202611190007&searchGubun=ing",
-          "date": "2026-11-19",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(건대입구역지구 지구단위계획) 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11215ANN202611230001&projCode=11215PPL202611200003&searchGubun=ing",
-          "date": "2026-11-23",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "토지거래허가구역 지정 및 조정",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-          "date": "2026-11-23",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획[장지택지개발사업지구 지구단위계획 결정(변경), 장지동 848 특별계획구역 지정 및 세부개발계획] 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611180001&projCode=11000PPL202611180011&searchGubun=ing",
-          "date": "2026-11-18",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(암사지구 지구단위계획) 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611180001&projCode=11740PPL202611180009&searchGubun=ing",
-          "date": "2026-11-18",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "청량근린공원 조성계획 변경결정(안) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202612020001&projCode=11230PPL202611040006&searchGubun=ing",
-          "date": "2026-12-02",
+          "title": "망원동 416-53번지 일대 주택정비형 재개발사업 정비계획 수립 및 정비구역 지정(안)에 대한 공람공고(정정)",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11440ANN202612030001&projCode=11440PPL202612030006&searchGubun=ing",
+          "date": "2026-12-03",
           "end_date": "",
           "gu": "",
           "is_new": true
-        },
-        {
-          "title": "도시관리계획(길동역 외 2개 역세권 지구단위계획) 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611190001&projCode=11740PPL202611190006&searchGubun=ing",
-          "date": "2026-11-19",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시계획시설 (중계문화공원) 조성계획(변경) 결정(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11350ANN202611270001&projCode=11350PPL202611270004&searchGubun=ing",
-          "date": "2026-11-27",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(도시계획시설:주차장) 결정(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11620ANN202611190001&projCode=11620PPL202611190005&searchGubun=ing",
-          "date": "2026-11-19",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "금천 아이사랑홈 건설사업(공공주택건설사업)에 따른 도시관리계획 결정(변경)(안)에 대한 주민 의견청취 공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230002&projCode=11000PPL202611230006&searchGubun=ing",
-          "date": "2026-11-23",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
         },
         {
           "title": "DDP 123 구역 도시정비형 재개발사업 정비구역 지정 및 정비계획 결정(안) 재공람 공고",
@@ -1286,9 +1230,9 @@
       "by_gu": {
         "11680": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "강남구",
             "is_new": true
@@ -1299,49 +1243,17 @@
             "date": "2026-12-02",
             "end_date": "",
             "gu": "강남구",
-            "is_new": true
+            "is_new": false
           }
         ],
         "11740": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "강동구",
             "is_new": true
-          },
-          {
-            "title": "도시관리계획(길동역 외 2개 역세권 지구단위계획) 결정(변경)(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611190001&projCode=11740PPL202611190006&searchGubun=ing",
-            "date": "2026-11-19",
-            "end_date": "",
-            "gu": "강동구",
-            "is_new": false
-          },
-          {
-            "title": "도시관리계획[고덕택지(명일동 상업용지) 지구단위계획] 결정(변경)(안) 재열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611180002&projCode=11740PPL202611180012&searchGubun=ing",
-            "date": "2026-11-18",
-            "end_date": "",
-            "gu": "강동구",
-            "is_new": false
-          },
-          {
-            "title": "토지거래허가구역 지정 및 조정",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "강동구",
-            "is_new": false
-          },
-          {
-            "title": "도시관리계획(암사지구 지구단위계획) 결정(변경)(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611180001&projCode=11740PPL202611180009&searchGubun=ing",
-            "date": "2026-11-18",
-            "end_date": "",
-            "gu": "강동구",
-            "is_new": false
           },
           {
             "title": "강동역세권2구역 장기전세주택 도시정비형 재개발사업 정비계획 결정 및 정비구역 지정(안)에 대한 공람공고",
@@ -1354,9 +1266,9 @@
         ],
         "11305": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "강북구",
             "is_new": true
@@ -1372,9 +1284,9 @@
         ],
         "11500": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "강서구",
             "is_new": true
@@ -1390,20 +1302,20 @@
         ],
         "11620": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획(신대방역 주변 지구단위계획구역 및 계획)결정(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11620ANN202612030001&projCode=11620PPL202612030001&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "관악구",
             "is_new": true
           },
           {
-            "title": "도시관리계획(도시계획시설:주차장) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11620ANN202611190001&projCode=11620PPL202611190005&searchGubun=ing",
-            "date": "2026-11-19",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "관악구",
-            "is_new": false
+            "is_new": true
           },
           {
             "title": "신림9구역 주택정비형 재개발사업 정비계획 수립 및 정비구역 결정(안) 공람 공고",
@@ -1416,27 +1328,19 @@
         ],
         "11215": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "광진구",
             "is_new": true
-          },
-          {
-            "title": "도시관리계획(건대입구역지구 지구단위계획) 결정(변경)(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11215ANN202611230001&projCode=11215PPL202611200003&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "광진구",
-            "is_new": false
           }
         ],
         "11530": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "구로구",
             "is_new": true
@@ -1460,64 +1364,32 @@
         ],
         "11545": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "금천구",
             "is_new": true
-          },
-          {
-            "title": "금천 아이사랑홈 건설사업(공공주택건설사업)에 따른 도시관리계획 결정(변경)(안)에 대한 주민 의견청취 공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230002&projCode=11000PPL202611230006&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "금천구",
-            "is_new": false
-          },
-          {
-            "title": "토지거래허가구역 지정 및 조정",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "금천구",
-            "is_new": false
           }
         ],
         "11350": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "노원구",
             "is_new": true
-          },
-          {
-            "title": "도시계획시설 (중계문화공원) 조성계획(변경) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11350ANN202611270001&projCode=11350PPL202611270004&searchGubun=ing",
-            "date": "2026-11-27",
-            "end_date": "",
-            "gu": "노원구",
-            "is_new": false
           }
         ],
         "11320": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "도봉구",
             "is_new": true
-          },
-          {
-            "title": "토지거래허가구역 지정 및 조정",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "도봉구",
-            "is_new": false
           }
         ],
         "11230": [
@@ -1527,46 +1399,22 @@
             "date": "2026-11-30",
             "end_date": "",
             "gu": "동대문구",
-            "is_new": true
-          },
-          {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
-            "end_date": "",
-            "gu": "동대문구",
-            "is_new": true
-          },
-          {
-            "title": "전농제12재정비촉진구역 주택정비형 재개발사업  공원조성계획(최초) 결정 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202612010001&projCode=11230PPL202612010007&searchGubun=ing",
-            "date": "2026-12-01",
-            "end_date": "",
-            "gu": "동대문구",
             "is_new": false
           },
           {
-            "title": "청량근린공원 조성계획 변경결정(안) 재열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202612020001&projCode=11230PPL202611040006&searchGubun=ing",
-            "date": "2026-12-02",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "동대문구",
             "is_new": true
-          },
-          {
-            "title": "토지거래허가구역 지정 및 조정",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "동대문구",
-            "is_new": false
           }
         ],
         "11590": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "동작구",
             "is_new": true
@@ -1577,7 +1425,7 @@
             "date": "2026-11-30",
             "end_date": "",
             "gu": "동작구",
-            "is_new": true
+            "is_new": false
           },
           {
             "title": "상도동 315-39번지 일대 개발행위허가 제한(안) 주민 열람공고",
@@ -1598,9 +1446,9 @@
         ],
         "11440": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "마포구",
             "is_new": true
@@ -1614,19 +1462,19 @@
             "is_new": false
           },
           {
-            "title": "망원동 416-53번지 일대 주택정비형 재개발사업 정비계획 수립 및 정비구역 지정(안)에 대한 공람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11440ANN202611180001&projCode=11440PPL202611180007&searchGubun=ing",
-            "date": "2026-11-18",
+            "title": "망원동 416-53번지 일대 주택정비형 재개발사업 정비계획 수립 및 정비구역 지정(안)에 대한 공람공고(정정)",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11440ANN202612030001&projCode=11440PPL202612030006&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "마포구",
-            "is_new": false
+            "is_new": true
           }
         ],
         "11410": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "서대문구",
             "is_new": true
@@ -1634,9 +1482,9 @@
         ],
         "11650": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "서초구",
             "is_new": true
@@ -1652,9 +1500,9 @@
         ],
         "11200": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "성동구",
             "is_new": true
@@ -1662,9 +1510,9 @@
         ],
         "11290": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "성북구",
             "is_new": true
@@ -1672,9 +1520,9 @@
         ],
         "11710": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "송파구",
             "is_new": true
@@ -1698,12 +1546,20 @@
         ],
         "11470": [
           {
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
+            "end_date": "",
+            "gu": "양천구",
+            "is_new": true
+          },
+          {
             "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
             "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
             "date": "2026-11-29",
             "end_date": "",
             "gu": "양천구",
-            "is_new": true
+            "is_new": false
           },
           {
             "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획, 목동CBS부지 특별계획구역 세부개발계획) 결정(변경)(안) 재열람공고",
@@ -1711,25 +1567,17 @@
             "date": "2026-12-01",
             "end_date": "",
             "gu": "양천구",
-            "is_new": true
+            "is_new": false
           }
         ],
         "11560": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "영등포구",
             "is_new": true
-          },
-          {
-            "title": "토지거래허가구역 지정 및 조정",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "영등포구",
-            "is_new": false
           },
           {
             "title": "도림동133-1번지 일대 주택정비형 재개발사업  정비구역 지정 및 정비계획 결정(안) 공람공고",
@@ -1742,9 +1590,17 @@
         ],
         "11170": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "청파동1가 97-35번지 일대 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정(안) 공람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11170ANN202612020001&projCode=11170PPL202612020014&searchGubun=ing",
+            "date": "2026-12-02",
+            "end_date": "",
+            "gu": "용산구",
+            "is_new": true
+          },
+          {
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "용산구",
             "is_new": true
@@ -1752,27 +1608,27 @@
         ],
         "11380": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "은평구",
             "is_new": true
-          },
-          {
-            "title": "토지거래허가구역 지정 및 조정",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-            "date": "2026-11-23",
-            "end_date": "",
-            "gu": "은평구",
-            "is_new": false
           }
         ],
         "11110": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획(세종로 지구단위계획) 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202612030001&projCode=11000PPL202612010001&searchGubun=ing",
+            "date": "2026-12-03",
+            "end_date": "",
+            "gu": "종로구",
+            "is_new": true
+          },
+          {
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "종로구",
             "is_new": true
@@ -1784,21 +1640,13 @@
             "end_date": "",
             "gu": "종로구",
             "is_new": false
-          },
-          {
-            "title": "도시계획시설(송현문화공원) 조성계획 결정(최초) 재열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611190001&projCode=11000PPL202611190007&searchGubun=ing",
-            "date": "2026-11-19",
-            "end_date": "",
-            "gu": "종로구",
-            "is_new": false
           }
         ],
         "11140": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "중구",
             "is_new": true
@@ -1822,9 +1670,9 @@
         ],
         "11260": [
           {
-            "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
-            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
-            "date": "2026-11-29",
+            "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+            "date": "2026-12-03",
             "end_date": "",
             "gu": "중랑구",
             "is_new": true
@@ -1833,9 +1681,17 @@
       },
       "all": [
         {
-          "title": "도시관리계획(도시계획시설: 철도, 녹지, 도로) 결정(변경)(안) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202611300001&projCode=11230PPL202607310001&searchGubun=ing",
-          "date": "2026-11-30",
+          "title": "청파동1가 97-35번지 일대 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정(안) 공람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11170ANN202612020001&projCode=11170PPL202612020014&searchGubun=ing",
+          "date": "2026-12-02",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
+        {
+          "title": "도시관리계획(세종로 지구단위계획) 결정(변경)(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202612030001&projCode=11000PPL202612010001&searchGubun=ing",
+          "date": "2026-12-03",
           "end_date": "",
           "gu": "",
           "is_new": true
@@ -1846,7 +1702,7 @@
           "date": "2026-11-30",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(역삼동 653-4 지구단위계획) 결정(변경)(안)",
@@ -1854,7 +1710,7 @@
           "date": "2026-12-02",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획, 목동CBS부지 특별계획구역 세부개발계획) 결정(변경)(안) 재열람공고",
@@ -1862,12 +1718,36 @@
           "date": "2026-12-01",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획 결정(변경),  목동 923-6번지 특별계획구역 지정 및 세부개발계획) 결정(안) 열람공고",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611290001&projCode=11000PPL202611290001&searchGubun=ing",
           "date": "2026-11-29",
+          "end_date": "",
+          "gu": "",
+          "is_new": false
+        },
+        {
+          "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11560ANN202612030001&projCode=11560PPL202612030003&searchGubun=ing",
+          "date": "2026-12-03",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
+        {
+          "title": "도시관리계획(도시계획시설: 철도, 녹지, 도로) 결정(변경)(안) 재열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202611300001&projCode=11230PPL202607310001&searchGubun=ing",
+          "date": "2026-11-30",
+          "end_date": "",
+          "gu": "",
+          "is_new": false
+        },
+        {
+          "title": "도시관리계획(신대방역 주변 지구단위계획구역 및 계획)결정(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11620ANN202612030001&projCode=11620PPL202612030001&searchGubun=ing",
+          "date": "2026-12-03",
           "end_date": "",
           "gu": "",
           "is_new": true
@@ -1937,24 +1817,8 @@
           "is_new": false
         },
         {
-          "title": "전농제12재정비촉진구역 주택정비형 재개발사업  공원조성계획(최초) 결정 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202612010001&projCode=11230PPL202612010007&searchGubun=ing",
-          "date": "2026-12-01",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "망원동 416-53번지 일대 주택정비형 재개발사업 정비계획 수립 및 정비구역 지정(안)에 대한 공람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11440ANN202611180001&projCode=11440PPL202611180007&searchGubun=ing",
-          "date": "2026-11-18",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획[고덕택지(명일동 상업용지) 지구단위계획] 결정(변경)(안) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611180002&projCode=11740PPL202611180012&searchGubun=ing",
+          "title": "도시관리계획[장지택지개발사업지구 지구단위계획 결정(변경), 장지동 848 특별계획구역 지정 및 세부개발계획] 결정(변경)(안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611180001&projCode=11000PPL202611180011&searchGubun=ing",
           "date": "2026-11-18",
           "end_date": "",
           "gu": "",
@@ -1969,84 +1833,12 @@
           "is_new": false
         },
         {
-          "title": "도시계획시설(송현문화공원) 조성계획 결정(최초) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611190001&projCode=11000PPL202611190007&searchGubun=ing",
-          "date": "2026-11-19",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(건대입구역지구 지구단위계획) 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11215ANN202611230001&projCode=11215PPL202611200003&searchGubun=ing",
-          "date": "2026-11-23",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "토지거래허가구역 지정 및 조정",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230001&projCode=11000PPL202611230001&searchGubun=ing",
-          "date": "2026-11-23",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획[장지택지개발사업지구 지구단위계획 결정(변경), 장지동 848 특별계획구역 지정 및 세부개발계획] 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611180001&projCode=11000PPL202611180011&searchGubun=ing",
-          "date": "2026-11-18",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(암사지구 지구단위계획) 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611180001&projCode=11740PPL202611180009&searchGubun=ing",
-          "date": "2026-11-18",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "청량근린공원 조성계획 변경결정(안) 재열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11230ANN202612020001&projCode=11230PPL202611040006&searchGubun=ing",
-          "date": "2026-12-02",
+          "title": "망원동 416-53번지 일대 주택정비형 재개발사업 정비계획 수립 및 정비구역 지정(안)에 대한 공람공고(정정)",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11440ANN202612030001&projCode=11440PPL202612030006&searchGubun=ing",
+          "date": "2026-12-03",
           "end_date": "",
           "gu": "",
           "is_new": true
-        },
-        {
-          "title": "도시관리계획(길동역 외 2개 역세권 지구단위계획) 결정(변경)(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11740ANN202611190001&projCode=11740PPL202611190006&searchGubun=ing",
-          "date": "2026-11-19",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시계획시설 (중계문화공원) 조성계획(변경) 결정(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11350ANN202611270001&projCode=11350PPL202611270004&searchGubun=ing",
-          "date": "2026-11-27",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(도시계획시설:주차장) 결정(안) 열람공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11620ANN202611190001&projCode=11620PPL202611190005&searchGubun=ing",
-          "date": "2026-11-19",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
-        },
-        {
-          "title": "금천 아이사랑홈 건설사업(공공주택건설사업)에 따른 도시관리계획 결정(변경)(안)에 대한 주민 의견청취 공고",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202611230002&projCode=11000PPL202611230006&searchGubun=ing",
-          "date": "2026-11-23",
-          "end_date": "",
-          "gu": "",
-          "is_new": false
         },
         {
           "title": "DDP 123 구역 도시정비형 재개발사업 정비구역 지정 및 정비계획 결정(안) 재공람 공고",
