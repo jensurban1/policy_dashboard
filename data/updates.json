@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:11:09.991143+09:00",
+  "updated_at": "2026-12-06T10:23:52.187384+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -203,7 +203,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "nars_report": {
       "name": "연구보고서",
@@ -247,7 +247,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "nars_research": {
       "name": "정책연구용역",
@@ -291,7 +291,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "seoul_press": {
       "name": "보도자료",
@@ -303,70 +303,70 @@
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471634",
           "date": "2026-12-04",
           "dept": "교통정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "오세훈 시장, 아시아 5개 도시 순방… 시민 삶의 질·도시경쟁력 높일 정책 현장 살핀다",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471610",
           "date": "2026-12-04",
           "dept": "도시외교담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시·서울연구원, 소가구 시대 미래 정책 방향 논의",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471609",
           "date": "2026-12-04",
           "dept": "조직담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, 휴식부터 전문상담까지…소방공무원 마음 회복공간 마련",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471608",
           "date": "2026-12-04",
           "dept": "소방재난본부",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, 음악으로 아리수 알린다…청년 뮤지션과 만든 앨범 '물들어봐' 공개",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471607",
           "date": "2026-12-04",
           "dept": "서울아리수본부",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고10시)(석간) 제12차 도시건축공동위원회 수권분과위원회 개최결과",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471606",
           "date": "2026-12-04",
           "dept": "도시관리과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고10시)(석간) 제24차 정비사업 통합심의위원회 개최결과",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471605",
           "date": "2026-12-04",
           "dept": "주거정비과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 한강엔 야외 사우나, DDP선 300명 겨울잠 대결…서울윈터페스티벌 이색 체험",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471604",
           "date": "2026-12-04",
           "dept": "문화정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 여의도 밝히는 '서울달'… 내 방에 띄울 굿즈로 대변신",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471603",
           "date": "2026-12-04",
           "dept": "서울디자인재단",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시설공단, 한양대와 '눈 치우는 AI 제설로봇' 공동개발 착수",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471602",
           "date": "2026-12-04",
           "dept": "서울시설공단",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울 특사경 수사력 도약의 장… 서울시 최초“특사경 역량강화의 날” 개최",
@@ -649,7 +649,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -762,7 +762,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "ntfc": {
       "name": "결정고시(안)",
@@ -1010,13 +1010,13 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-05"
+      "crawled_at": "2026-12-06"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-12-05",
+      "crawled_at": "2026-12-06",
       "items": [
         {
           "title": "청파동1가 97-35번지 일대 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정(안) 공람공고",
@@ -1096,7 +1096,7 @@
           "date": "2026-12-04",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "신촌지역 마포4구역 및 신촌지역 마포4구역 9지구 도시정비형 재개발사업 정비구역 및 정비계획 결정(변경)(안) 재공람공고",
@@ -1195,7 +1195,7 @@
             "date": "2026-12-04",
             "end_date": "",
             "gu": "강남구",
-            "is_new": true
+            "is_new": false
           },
           {
             "title": "도시관리계획[방림부지 지구단위계획 및 특별계획구역(방림1블럭 A획지) 세부개발계획] 결정(변경)(안) 열람공고",
@@ -1678,7 +1678,7 @@
           "date": "2026-12-04",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "신촌지역 마포4구역 및 신촌지역 마포4구역 9지구 도시정비형 재개발사업 정비구역 및 정비계획 결정(변경)(안) 재공람공고",
