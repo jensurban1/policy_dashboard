@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:37:15.302741+09:00",
+  "updated_at": "2026-12-09T13:29:08.753198+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -10,7 +10,7 @@
           "title": "[국토정책Brief 제1092호] 외국인 밀집지역의 지역사회통합 실태와 촉진방안",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103050000&bid=0022&act=view&list_no=8036989",
           "date": "2026-12-07",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[국토정책Brief 제1091호] 지자체 도로포장 자산관리 현황 및 정책제언",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -78,7 +78,7 @@
           "title": "부동산세제의 주택시장 영향과 정책제언",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103090000&bid=0022&act=view&list_no=8036822",
           "date": "2026-12-07",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "연령별 주택가격 인식의 영향 요인 연구",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -203,7 +203,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "nars_report": {
       "name": "연구보고서",
@@ -211,43 +211,43 @@
       "list_url": "https://www.nars.go.kr/report/list.do?cmsCode=CM0043",
       "items": [
         {
+          "title": "2026 선전 APEC 정상회의 결과와 의회외교 전략",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50023",
+          "date": "2026-12-09",
+          "is_new": true
+        },
+        {
+          "title": "2026년 석유수급 위기 대응체계의 개선과제 - 석유최고가격제·비축유 활용 및 위기단계별 정책운영을 중심으로",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50021",
+          "date": "2026-12-09",
+          "is_new": true
+        },
+        {
           "title": "직장 내 괴롭힘 제도의 적용범위는 어디까지 확대되어야 하는가-ILO 제190호 협약 비준 논의를 계기로 본 법제 개선방안과 사회적 대화의 필요성",
           "url": "https://www.nars.go.kr/report/view.do?nttId=50011",
           "date": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "정부출연연구기관 첫 기본계획, 무엇을 준비해야 하나? 타 정책과 연계, 출연연 의견 반영, 하위 규범 정비를 중심으로",
           "url": "https://www.nars.go.kr/report/view.do?nttId=50014",
           "date": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "국회입법조사처·이강일 의원실·김재섭 의원실 정책토론회 공동 개최 -보험금청구권신탁 제도개선  정책토론회",
           "url": "https://www.nars.go.kr/report/view.do?nttId=50012",
           "date": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "미국 바이낸스(Binance) 사태로 본  북한의 사이버 금융 해킹과 우리의 대응 과제",
           "url": "https://www.nars.go.kr/report/view.do?nttId=50009",
           "date": "2026-12-07",
-          "is_new": true
-        },
-        {
-          "title": "반복되는 지방의료원 관련 입법 논의, 제22대 국회의 과제는? 지방의료원 관련 법률안의 발의·심사 현황과 미해결 입법과제",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50007",
-          "date": "2026-12-07",
-          "is_new": false
-        },
-        {
-          "title": "한준호 의원·최형두 의원, 국회입법조사처 공동 세미나 -AI 보안 위험 대응을 위한 과제",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50005",
-          "date": "2026-12-07",
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "nars_research": {
       "name": "정책연구용역",
@@ -291,7 +291,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "seoul_press": {
       "name": "보도자료",
@@ -299,186 +299,291 @@
       "list_url": "https://www.seoul.go.kr/news/news_report.do",
       "items": [
         {
+          "title": "(자료제공) 서울시, 철도노조파업(12.10) 대비 비상수송대책 시행",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471879",
+          "date": "2026-12-09",
+          "dept": "교통정책과",
+          "is_new": true
+        },
+        {
+          "title": "서울시, 연말 심야 교통편 늘린다… 택시 1천 대 추가 공급·주요지점 버스 막차 새벽 1시까지",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471854",
+          "date": "2026-12-09",
+          "dept": "택시정책과",
+          "is_new": true
+        },
+        {
+          "title": "북악산 자락 노후주거지, 경관 살리고 규제풀어 재개발 활로 열다 서울시, 정릉동 898-16 일대 신속통합기획 확정",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471853",
+          "date": "2026-12-09",
+          "dept": "신속통합기획과",
+          "is_new": true
+        },
+        {
+          "title": "오세훈 시장·오은영 박사, 고립·은둔청년과 가족의 회복을 위한 공감토크",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471851",
+          "date": "2026-12-09",
+          "dept": "청년사업담당관",
+          "is_new": true
+        },
+        {
+          "title": "겨울축제·명소·심야이동까지, 24시간 활력경제 한눈에 서울시, 「오늘밤 서울은?」캠페인 오픈",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471850",
+          "date": "2026-12-09",
+          "dept": "콘텐츠담당관",
+          "is_new": true
+        },
+        {
+          "title": "세계인권선언일 맞아… 서울시, 시민 인권보호 우수사례 발굴·표창 확대",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471849",
+          "date": "2026-12-09",
+          "dept": "시민감사옴부즈만위원회",
+          "is_new": true
+        },
+        {
+          "title": "서울시, 어린이 통학로에‘스마트폴’26기 추가 설치 …안전한 등하굣길 만든다",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471848",
+          "date": "2026-12-09",
+          "dept": "정보통신과",
+          "is_new": true
+        },
+        {
+          "title": "서울시, 규제 완화로 역세권 주택공급 확대… 시흥·온수역 2,247세대 추진",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471847",
+          "date": "2026-12-09",
+          "dept": "건축기획과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울시, 한강·지천 수변문화공간 넓힌다… 문화시설 야간 개방도 확대 검토",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471846",
+          "date": "2026-12-09",
+          "dept": "디자인정책담당관",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울시 라이브서울,‘제4회 한국공공브랜드대상’공공부문 종합대상 수상",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471845",
+          "date": "2026-12-09",
+          "dept": "콘텐츠담당관",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 2027년 겨울 시정 현장서 직무 경험 쌓는다… ‘서울시 청년 시정 서포터즈’12월 10일부터 모집",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471844",
+          "date": "2026-12-09",
+          "dept": "청년정책담당관",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울시, 공시지가 조사부터 검증까지… 베트남에 운영 노하우 공유",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471843",
+          "date": "2026-12-09",
+          "dept": "토지관리과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 市 시민감사옴부즈만위원회, 홍콩 옴부즈만과 업무협약 체결…국제협력 강화",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471842",
+          "date": "2026-12-09",
+          "dept": "시민감사옴부즈만위원회",
+          "is_new": true
+        },
+        {
+          "title": "(석간) AI 활용을 넘어 직접 개발까지! 115명이 두 달 만에 완성한 나만의 AI",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471841",
+          "date": "2026-12-09",
+          "dept": "서울시 여성가족재단",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울시 사회복지, 혼자 고민하는 복지에서 함께 해결하는 복지로",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/471840",
+          "date": "2026-12-09",
+          "dept": "서울시복지재단",
+          "is_new": true
+        },
+        {
           "title": "(대변인 입장문) 서울시의 한강버스 관련 진상규명 노력을 외면하고 사실관계를 왜곡한 권익위의 결정에 강력한 유감을 표합니다",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471816",
           "date": "2026-12-08",
           "dept": "언론담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울·상하이, 디지털경제·금융·과학기술 협력 확대… 서울 기업 중국 진출 지원",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471814",
           "date": "2026-12-08",
           "dept": "도시외교담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고14시) 서울시민의 목소리, 도시와 건축에 담는다… 제6회 서울도시건축비엔날레 비전 공개",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471790",
           "date": "2026-12-08",
           "dept": "미래공간담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고15시) 일상 속 불편, 시민 아이디어로 푼다…규제혁신 공모전 시상식·성과토론회 개최",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471789",
           "date": "2026-12-08",
           "dept": "창의규제담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, 노후불량 하수관로 정비 국비 415억 원 확보…위험구간 정비 확대",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471788",
           "date": "2026-12-08",
           "dept": "물재생계획과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시 '잠들지 않는 도시' 뉴욕에 도전장…타임스퀘어에 '서울의 밤' 띄운다",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471787",
           "date": "2026-12-08",
           "dept": "서울브랜드담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, 한파 대비 '배달라이더 편의점 쉼터' 3천 곳 운영",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471786",
           "date": "2026-12-08",
           "dept": "노동정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "“이번 겨울방학 뭐 하지?”…서울 청소년시설에 즐길 거리 ‘풍성’",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471785",
           "date": "2026-12-08",
           "dept": "청소년정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "시민이 그린 별주부전부터 고교생의 산수화까지 DDP가 캔버스로",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471784",
           "date": "2026-12-08",
           "dept": "서울디자인재단",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "로봇으로 살아나는 안데르센의 상상력…서울서 만나는 특별한 동화 세계",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471783",
           "date": "2026-12-08",
           "dept": "서울시립과학관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 덕수궁~명동 잇는 보행길 넒어졌다… 서울시, 소공로 일대 보행환경 개선 완료",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471782",
           "date": "2026-12-08",
           "dept": "생활교통안전과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) \"빗물 새던 집이 새집처럼\"… 서울시, 민관협력 '주거안심동행' 5년간 240가구 집수리",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471781",
           "date": "2026-12-08",
           "dept": "주거복지과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고10시)(석간) 폭설·도로 결빙에 행정 경계 없다… 서울시, 광역 제설 협력방안 모색",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471780",
           "date": "2026-12-08",
           "dept": "재난안전정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시, 지역사랑상품권 디지털 혁신 이끈다…지자체 최초 예금토큰 도입 추진",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471779",
           "date": "2026-12-08",
           "dept": "소상공인정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시-KISA-국토안전관리원, 건설안전 특화 지능형 CCTV 성능 높인다",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471778",
           "date": "2026-12-08",
           "dept": "건설혁신담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시, 이디야커피·전국카페사장협동조합과 손잡고 커피박 재활용 확대",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471777",
           "date": "2026-12-08",
           "dept": "자원순환과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울도서관, 수험생 응원 북콘서트…수능 필적확인 시 <비상> 강원석 시인 초청",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471776",
           "date": "2026-12-08",
           "dept": "서울도서관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시복지재단, 2026년 서울시 지역자율형 사회서비스투자사업 성과공유회 성료",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471775",
           "date": "2026-12-08",
           "dept": "서울시복지재단",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "영등포 쪽방 주민 새 보금자리 갈때까지 안전하게…市전기 인덕션 120대 교체",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471717",
           "date": "2026-12-07",
           "dept": "자활지원과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고13시) 오세훈 시장, 상하이 대한민국 임시정부 청사 찾아… 독립선열 헌신 기려",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471716",
           "date": "2026-12-07",
           "dept": "도시외교담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "지하안전 위험 미리 찾는다… 서울시, 국내외 전문가와 지하안전 해법 모색",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471715",
           "date": "2026-12-07",
           "dept": "지하안전과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "일회용 물티슈 안전 비상…  서울시, 세균수 기준치 3,280배 초과 제품 적발",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471714",
           "date": "2026-12-07",
           "dept": "안전수사과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시 정책 궁금할 땐 'AI 서울시 백과'에 물어보세요… 답변부터 출처까지 한눈에",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471713",
           "date": "2026-12-07",
           "dept": "서울도서관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, 지방노동감독 착수…1호 감독 분야는 '경비노동자 근로조건'",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471712",
           "date": "2026-12-07",
           "dept": "노동정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, “이산가족, 우리 가족이자 이웃입니다” 웹툰 전시",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471711",
           "date": "2026-12-07",
           "dept": "대외협력과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고15시) 서울시가 키운 핀테크 기업, 정책 자문 참여…AI·디지털 금융 시대 성장전략 모색",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/471710",
           "date": "2026-12-07",
           "dept": "금융투자과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 퇴근 후 동네 골목에서 즐기는 저녁… 서울 달빛야장 2028년까지 25곳으로 확대",
@@ -542,114 +647,9 @@
           "date": "2026-12-06",
           "dept": "고령사회대응과",
           "is_new": false
-        },
-        {
-          "title": "2026년 가장 큰 행복을 안겨준 서울의 정책은. 「2026 서울시 10대 뉴스」온라인 투표 12.7.부터 시작",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471681",
-          "date": "2026-12-06",
-          "dept": "홍보담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 고립·은둔 청년에게 세상을 잇습니다.…안부살핌소포’발송",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471680",
-          "date": "2026-12-06",
-          "dept": "청년사업담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울 건설 발전 이끈 13인,‘서울특별시 건설상’시상",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471679",
-          "date": "2026-12-06",
-          "dept": "기술심사담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 2026 중장년 가치동행일자리 성과공유회 개최…올해 6천 개 일자리 성과 나눈다",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471678",
-          "date": "2026-12-06",
-          "dept": "중장년지원과",
-          "is_new": false
-        },
-        {
-          "title": "기술을 매출로… 서울시, '서울그린바이오허브' 입주기업 12개사 모집",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471677",
-          "date": "2026-12-06",
-          "dept": "농수산유통과",
-          "is_new": false
-        },
-        {
-          "title": "서울연구원,‘시민 일상 속, 녹지를 잇고 삶을 연결하다’정책포럼 개최",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471666",
-          "date": "2026-12-06",
-          "dept": "서울연구원",
-          "is_new": false
-        },
-        {
-          "title": "서울역사박물관 소장 조선 초기 고문서 2건, 서울시 유형문화유산 지정",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471662",
-          "date": "2026-12-06",
-          "dept": "서울역사박물관",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 서울시. 고양신사선 등 3개 사업 제5차 국가철도망 반영… 서북·서남권 숙원사업 결실",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471634",
-          "date": "2026-12-04",
-          "dept": "교통정책과",
-          "is_new": false
-        },
-        {
-          "title": "오세훈 시장, 아시아 5개 도시 순방… 시민 삶의 질·도시경쟁력 높일 정책 현장 살핀다",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471610",
-          "date": "2026-12-04",
-          "dept": "도시외교담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시·서울연구원, 소가구 시대 미래 정책 방향 논의",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471609",
-          "date": "2026-12-04",
-          "dept": "조직담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 휴식부터 전문상담까지…소방공무원 마음 회복공간 마련",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471608",
-          "date": "2026-12-04",
-          "dept": "소방재난본부",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 음악으로 아리수 알린다…청년 뮤지션과 만든 앨범 '물들어봐' 공개",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471607",
-          "date": "2026-12-04",
-          "dept": "서울아리수본부",
-          "is_new": false
-        },
-        {
-          "title": "(엠바고10시)(석간) 제12차 도시건축공동위원회 수권분과위원회 개최결과",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471606",
-          "date": "2026-12-04",
-          "dept": "도시관리과",
-          "is_new": false
-        },
-        {
-          "title": "(엠바고10시)(석간) 제24차 정비사업 통합심의위원회 개최결과",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471605",
-          "date": "2026-12-04",
-          "dept": "주거정비과",
-          "is_new": false
-        },
-        {
-          "title": "(석간) 한강엔 야외 사우나, DDP선 300명 겨울잠 대결…서울윈터페스티벌 이색 체험",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471604",
-          "date": "2026-12-04",
-          "dept": "문화정책과",
-          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -762,7 +762,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "ntfc": {
       "name": "결정고시(안)",
@@ -775,7 +775,7 @@
           "date": "2026-12-03",
           "gu": "서울특별시",
           "notice_no": "2026-680",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "성동자양빌라 소규모재건축정비사업 조합설립인가 및 지형도면 고시",
@@ -805,7 +805,7 @@
           "title": "도시관리계획(도시계획시설: 도로, 철도) 결정(변경) 및 지형도면 고시",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612020008",
           "date": "2026-12-03",
-          "gu": "동작구",
+          "gu": "서울특별시",
           "notice_no": "2026-159",
           "is_new": false
         },
@@ -815,15 +815,15 @@
           "date": "2026-12-03",
           "gu": "동작구",
           "notice_no": "2026-696",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「장위동 68-274번지 일대 가로주택정비사업」  조합설립인가 및 행위제한과 지형도면 고시",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11290NTC202612080005",
           "date": "2026-12-03",
-          "gu": "성북구",
+          "gu": "서울특별시",
           "notice_no": "2026-176",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획(서울레미콘 부지 지구단위계획구역 및 계획, 특별계획구역 세부개발계획) 결정 및 지형도면 정정고시",
@@ -837,9 +837,9 @@
           "title": "도시관리계획(도시계획시설 : 도로 및 경관녹지) 실시계획(변경)인가 및 지형도면 고시",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11650NTC202612080003",
           "date": "2026-12-03",
-          "gu": "서초구",
+          "gu": "서울특별시",
           "notice_no": "2026-250",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "노량진재정비촉진지구 재정비촉진계획(노량진1구역, 노량진3구역)변경 결정 및 지형도면 고시",
@@ -847,7 +847,7 @@
           "date": "2026-11-26",
           "gu": "서울특별시",
           "notice_no": "2026-679",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "답십리근린공원 조성계획(경미한 변경) 및 지형도면 고시",
@@ -880,6 +880,14 @@
           "gu": "강남구",
           "notice_no": "2026-668",
           "is_new": false
+        },
+        {
+          "title": "상도15구역 주택정비형 재개발사업 정비구역 지정(경미한 변경), 정비계획 결정(경미한 변경) 및 지구단위계획 결정(경미한 변경) 고시",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612080009",
+          "date": "2026-11-26",
+          "gu": "동작구",
+          "notice_no": "2026-1557",
+          "is_new": true
         },
         {
           "title": "중곡1동 A구역 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정, 지구단위계획(구역) 결정 및 지형도면 고시",
@@ -930,12 +938,20 @@
           "is_new": false
         },
         {
+          "title": "사당5 주택재건축사업 정비구역 및 정비계획 (경미한)변경 결정 및 지형도면 고시",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612080010",
+          "date": "2026-11-26",
+          "gu": "동작구",
+          "notice_no": "2026-158",
+          "is_new": true
+        },
+        {
           "title": "강일 도시개발구역 개발계획 변경, 실시계획 변경인가 및 지형도면 고시",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11740NTC202612070009",
           "date": "2026-11-26",
           "gu": "서울특별시",
           "notice_no": "2026-675",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "도시관리계획((구)서초소방학교 부지 일대 지구단위계획구역 및 계획) 결정 및 지형도면 고시",
@@ -943,22 +959,6 @@
           "date": "2026-11-19",
           "gu": "서울특별시",
           "notice_no": "2026-647",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(상도동 상도역세권 지구단위계획) 결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612080008",
-          "date": "2026-11-19",
-          "gu": "동작구",
-          "notice_no": "2026-146",
-          "is_new": true
-        },
-        {
-          "title": "도시관리계획(동대문역사문화공원 주변 지구단위계획 및 미공병단 부지  특별계획구역 세부개발계획) 결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11140NTC202611160012",
-          "date": "2026-11-19",
-          "gu": "서울특별시",
-          "notice_no": "2026-637",
           "is_new": false
         },
         {
@@ -1010,13 +1010,13 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-08"
+      "crawled_at": "2026-12-09"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-12-08",
+      "crawled_at": "2026-12-09",
       "items": [
         {
           "title": "개발행위허가 제한지역 지정을 위한 열람공고 [신당청구 역세권 일대 지구단위계획구역 내 신당동 295-27일대 등 2개소 구역]",
@@ -1024,7 +1024,7 @@
           "date": "2026-12-08",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "청파동1가 97-35번지 일대 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정(안) 공람공고",
@@ -1051,12 +1051,28 @@
           "is_new": false
         },
         {
+          "title": "신당 제8구역 주택정비형 재개발사업 구역 내 소공원3 조성계획결정(최초) 의견청취 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202612090002&projCode=11140PPL202612090004&searchGubun=ing",
+          "date": "2026-12-09",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
+        {
           "title": "도시관리계획(역삼동 653-4 지구단위계획) 결정(변경)(안)",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11680ANN202612020001&projCode=11680PPL202612020013&searchGubun=ing",
           "date": "2026-12-02",
           "end_date": "",
           "gu": "",
           "is_new": false
+        },
+        {
+          "title": "신당 제8구역 주택정비형 재개발사업 구역 내 어린이공원 조성계획결정(변경) 의견청취 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202612090001&projCode=11140PPL202612090001&searchGubun=ing",
+          "date": "2026-12-09",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
         },
         {
           "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획, 목동CBS부지 특별계획구역 세부개발계획) 결정(변경)(안) 재열람공고",
@@ -1120,7 +1136,7 @@
           "date": "2026-12-08",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "상도동 315-39번지 일대 개발행위허가 제한(안) 주민 열람공고",
@@ -1392,7 +1408,7 @@
             "date": "2026-12-08",
             "end_date": "",
             "gu": "영등포구",
-            "is_new": true
+            "is_new": false
           },
           {
             "title": "도림동133-1번지 일대 주택정비형 재개발사업  정비구역 지정 및 정비계획 결정(안) 공람공고",
@@ -1431,6 +1447,22 @@
             "date": "2026-12-08",
             "end_date": "",
             "gu": "중구",
+            "is_new": false
+          },
+          {
+            "title": "신당 제8구역 주택정비형 재개발사업 구역 내 어린이공원 조성계획결정(변경) 의견청취 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202612090001&projCode=11140PPL202612090001&searchGubun=ing",
+            "date": "2026-12-09",
+            "end_date": "",
+            "gu": "중구",
+            "is_new": true
+          },
+          {
+            "title": "신당 제8구역 주택정비형 재개발사업 구역 내 소공원3 조성계획결정(최초) 의견청취 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202612090002&projCode=11140PPL202612090004&searchGubun=ing",
+            "date": "2026-12-09",
+            "end_date": "",
+            "gu": "중구",
             "is_new": true
           },
           {
@@ -1451,7 +1483,7 @@
           "date": "2026-12-08",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "청파동1가 97-35번지 일대 주택정비형 재개발사업 정비계획 결정 및 정비구역 지정(안) 공람공고",
@@ -1478,12 +1510,28 @@
           "is_new": false
         },
         {
+          "title": "신당 제8구역 주택정비형 재개발사업 구역 내 소공원3 조성계획결정(최초) 의견청취 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202612090002&projCode=11140PPL202612090004&searchGubun=ing",
+          "date": "2026-12-09",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
+        {
           "title": "도시관리계획(역삼동 653-4 지구단위계획) 결정(변경)(안)",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11680ANN202612020001&projCode=11680PPL202612020013&searchGubun=ing",
           "date": "2026-12-02",
           "end_date": "",
           "gu": "",
           "is_new": false
+        },
+        {
+          "title": "신당 제8구역 주택정비형 재개발사업 구역 내 어린이공원 조성계획결정(변경) 의견청취 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11140ANN202612090001&projCode=11140PPL202612090001&searchGubun=ing",
+          "date": "2026-12-09",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
         },
         {
           "title": "도시관리계획(서울목동지구 택지개발사업 지구단위계획, 목동CBS부지 특별계획구역 세부개발계획) 결정(변경)(안) 재열람공고",
@@ -1547,7 +1595,7 @@
           "date": "2026-12-08",
           "end_date": "",
           "gu": "",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "상도동 315-39번지 일대 개발행위허가 제한(안) 주민 열람공고",
