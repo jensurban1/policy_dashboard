@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:22:35.876721+09:00",
+  "updated_at": "2026-12-13T17:20:22.904123+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -203,7 +203,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "nars_report": {
       "name": "연구보고서",
@@ -247,7 +247,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "nars_research": {
       "name": "정책연구용역",
@@ -291,13 +291,69 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "seoul_press": {
       "name": "보도자료",
       "org": "서울특별시",
       "list_url": "https://www.seoul.go.kr/news/news_report.do",
       "items": [
+        {
+          "title": "국내 최초 '운전석 비운 자율주행택시' 상암서 운행…무인 자율주행 시대 성큼",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472072",
+          "date": "2026-12-13",
+          "dept": "미래첨단교통과",
+          "is_new": true
+        },
+        {
+          "title": "서울갤러리의 첫 겨울 이야기, 산타마을로 초대합니다!",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472071",
+          "date": "2026-12-13",
+          "dept": "홍보담당관",
+          "is_new": true
+        },
+        {
+          "title": "'해치' 넷플릭스 타고 전 세계 안방으로…유튜브 2천만 뷰 인기 잇는다",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472070",
+          "date": "2026-12-13",
+          "dept": "서울브랜드담당관",
+          "is_new": true
+        },
+        {
+          "title": "서울시·토스뱅크, 돈의동 쪽방촌에 겨울맞이 온기 나눔",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472069",
+          "date": "2026-12-13",
+          "dept": "자활지원과",
+          "is_new": true
+        },
+        {
+          "title": "12월은 자동차세 납부의 달…12월 31일까지 납부",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472068",
+          "date": "2026-12-13",
+          "dept": "세무과",
+          "is_new": true
+        },
+        {
+          "title": "서울시, 수도사업 운영·관리 평가 최우수… 특·광역시 중 최고",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472067",
+          "date": "2026-12-13",
+          "dept": "서울아리수본부",
+          "is_new": true
+        },
+        {
+          "title": "제4차 재생 분과위원회 및 제15차 신속통합기회 수권분과 위원회 개최결과",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472066",
+          "date": "2026-12-13",
+          "dept": "도시계획과",
+          "is_new": true
+        },
+        {
+          "title": "(자료제공 )서울시장 사후동정 - 오세훈 시장. 12일(토) ‘2026 서울윈터페스티벌’ 통합 개막식 참석",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472091",
+          "date": "2026-12-12",
+          "dept": "언론담당관",
+          "is_new": true
+        },
         {
           "title": "수어로 맞이하는 식당, 이웃 만나는 카페… 서울시 '아름다운 동행가게' 2배로 늘어",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472046",
@@ -591,65 +647,9 @@
           "date": "2026-12-09",
           "dept": "토지관리과",
           "is_new": false
-        },
-        {
-          "title": "(석간) 市 시민감사옴부즈만위원회, 홍콩 옴부즈만과 업무협약 체결…국제협력 강화",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471842",
-          "date": "2026-12-09",
-          "dept": "시민감사옴부즈만위원회",
-          "is_new": false
-        },
-        {
-          "title": "(석간) AI 활용을 넘어 직접 개발까지! 115명이 두 달 만에 완성한 나만의 AI",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471841",
-          "date": "2026-12-09",
-          "dept": "서울시 여성가족재단",
-          "is_new": false
-        },
-        {
-          "title": "(석간) 서울시 사회복지, 혼자 고민하는 복지에서 함께 해결하는 복지로",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471840",
-          "date": "2026-12-09",
-          "dept": "서울시복지재단",
-          "is_new": false
-        },
-        {
-          "title": "(대변인 입장문) 서울시의 한강버스 관련 진상규명 노력을 외면하고 사실관계를 왜곡한 권익위의 결정에 강력한 유감을 표합니다",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471816",
-          "date": "2026-12-08",
-          "dept": "언론담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울·상하이, 디지털경제·금융·과학기술 협력 확대… 서울 기업 중국 진출 지원",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471814",
-          "date": "2026-12-08",
-          "dept": "도시외교담당관",
-          "is_new": false
-        },
-        {
-          "title": "(엠바고14시) 서울시민의 목소리, 도시와 건축에 담는다… 제6회 서울도시건축비엔날레 비전 공개",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471790",
-          "date": "2026-12-08",
-          "dept": "미래공간담당관",
-          "is_new": false
-        },
-        {
-          "title": "(엠바고15시) 일상 속 불편, 시민 아이디어로 푼다…규제혁신 공모전 시상식·성과토론회 개최",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471789",
-          "date": "2026-12-08",
-          "dept": "창의규제담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 노후불량 하수관로 정비 국비 415억 원 확보…위험구간 정비 확대",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/471788",
-          "date": "2026-12-08",
-          "dept": "물재생계획과",
-          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -762,7 +762,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "ntfc": {
       "name": "결정고시(안)",
@@ -927,7 +927,7 @@
           "date": "2026-11-26",
           "gu": "중랑구",
           "notice_no": "2026-135",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "상도15구역 주택정비형 재개발사업 정비구역 지정(경미한 변경), 정비계획 결정(경미한 변경) 및 지구단위계획 결정(경미한 변경) 고시",
@@ -1010,13 +1010,13 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-12"
+      "crawled_at": "2026-12-13"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-12-12",
+      "crawled_at": "2026-12-13",
       "items": [
         {
           "title": "도시계획시설(학교) 사업 실시계획인가를 위한 열람공고",
