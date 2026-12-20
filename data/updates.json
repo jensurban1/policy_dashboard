@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:42:33.274770+09:00",
+  "updated_at": "2026-12-21T08:00:03.173226+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-20"
+      "crawled_at": "2026-12-21"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-20"
+      "crawled_at": "2026-12-21"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -203,7 +203,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-20"
+      "crawled_at": "2026-12-21"
     },
     "nars_report": {
       "name": "연구보고서",
@@ -247,7 +247,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-20"
+      "crawled_at": "2026-12-21"
     },
     "nars_research": {
       "name": "정책연구용역",
@@ -291,7 +291,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-20"
+      "crawled_at": "2026-12-21"
     },
     "seoul_press": {
       "name": "보도자료",
@@ -303,7 +303,7 @@
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472519",
           "date": "2026-12-19",
           "dept": "언론담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 18일(금) 서울광장 스케이트장 개장식 참석",
@@ -649,7 +649,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-20"
+      "crawled_at": "2026-12-21"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -762,262 +762,29 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-20"
+      "crawled_at": "2026-12-21"
     },
     "ntfc": {
       "name": "결정고시(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4030100001",
-      "items": [
-        {
-          "title": "도시관리계획(서울발산지구 지구단위계획) 결정(변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202612150004",
-          "date": "2026-12-17",
-          "gu": "서울특별시",
-          "notice_no": "2026-732",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(상계(1,2단계) 택지개발지구 지구단위계획)  결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11350NTC202612170005",
-          "date": "2026-12-17",
-          "gu": "노원구",
-          "notice_no": "2026-104",
-          "is_new": false
-        },
-        {
-          "title": "중구 다산권 성곽마을 관리형 주거환경개선사업 정비계획 변경(경미한 사형) 결정 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11140NTC202612180001",
-          "date": "2026-12-16",
-          "gu": "중구",
-          "notice_no": "2026-85",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(광운대역 물류부지 지구단위계획) 결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202612080011",
-          "date": "2026-12-10",
-          "gu": "서울특별시",
-          "notice_no": "2026-702",
-          "is_new": false
-        },
-        {
-          "title": "도시계획시설(도로) 결정(경미한 변경) 및 지형도면 변경, 도시계획시설(도로) 사업 실시계획(변경) 작성 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202612170004",
-          "date": "2026-12-10",
-          "gu": "서울특별시",
-          "notice_no": "2026-703",
-          "is_new": false
-        },
-        {
-          "title": "온수근린공원 조성계획 결정(변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11530NTC202609290026",
-          "date": "2026-12-10",
-          "gu": "서울특별시",
-          "notice_no": "2026-710",
-          "is_new": false
-        },
-        {
-          "title": "개발행위허가 제한 해제 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11560NTC202612150002",
-          "date": "2026-12-10",
-          "gu": "영등포구",
-          "notice_no": "2026-202",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(강남구 신사동 503-2번지 역세권 활성화사업  지구단위계획구역 지정 및 계획) 결정 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11680NTC202612100008",
-          "date": "2026-12-10",
-          "gu": "강남구",
-          "notice_no": "2026-707",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(서초동 1342번지 일대 지구단위계획 변경 및  특별계획구역⑤ 세부개발계획 결정) 결정(변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11650NTC202612110008",
-          "date": "2026-12-10",
-          "gu": "서초구",
-          "notice_no": "2026-712",
-          "is_new": false
-        },
-        {
-          "title": "흑석재정비촉진지구 재정비촉진계획 변경 결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202612070008",
-          "date": "2026-12-10",
-          "gu": "서울특별시",
-          "notice_no": "2026-718",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(테헤란로 지구단위계획) 결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11680NTC202612150003",
-          "date": "2026-12-10",
-          "gu": "강남구",
-          "notice_no": "2026-231",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획[강동역 역세권 활성화 도시정비형 재개발 정비계획, 천호지구 지구단위계획, C3 특별계획구역 세부개발계획] 결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11740NTC202612170007",
-          "date": "2026-12-09",
-          "gu": "강동구",
-          "notice_no": "2026-221",
-          "is_new": false
-        },
-        {
-          "title": "미아중심재정비촉진지구 재정비촉진계획(강북5구역)변경(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202612080004",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-680",
-          "is_new": false
-        },
-        {
-          "title": "상계동 모아타운 3구역 가로주택정비사업 조합설립인가 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11350NTC202612170008",
-          "date": "2026-12-03",
-          "gu": "노원구",
-          "notice_no": "2026-100",
-          "is_new": false
-        },
-        {
-          "title": "성동자양빌라 소규모재건축정비사업 조합설립인가 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11200NTC202612020016",
-          "date": "2026-12-03",
-          "gu": "성동구",
-          "notice_no": "2026-158",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(국제교류복합지구 지구단위계획 및 잠실 스포츠MICE 복합공간 특별계획구역 세부개발계획) 결정(변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202609160009",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-691",
-          "is_new": false
-        },
-        {
-          "title": "도시계획시설(사회복지시설) 결정 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11350NTC202610060006",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-96",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(온수역 일대 지구단위계획 내 화창기공 특별계획구역 세부개발계획 수립) 결정(경미한 변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11530NTC202612150005",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-184",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(도시계획시설: 도로, 철도) 결정(변경) 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612020008",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-159",
-          "is_new": false
-        },
-        {
-          "title": "대림삼거리역 역세권 활성화사업(도시정비형 재개발) 정비구역 지정 및 정비계획 결정, 지구단위계획 결정 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612080007",
-          "date": "2026-12-03",
-          "gu": "동작구",
-          "notice_no": "2026-696",
-          "is_new": false
-        },
-        {
-          "title": "「장위동 68-274번지 일대 가로주택정비사업」  조합설립인가 및 행위제한과 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11290NTC202612080005",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-176",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(서울레미콘 부지 지구단위계획구역 및 계획, 특별계획구역 세부개발계획) 결정 및 지형도면 정정고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11000NTC202611270003",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-681",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(도시계획시설 : 도로 및 경관녹지) 실시계획(변경)인가 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11650NTC202612080003",
-          "date": "2026-12-03",
-          "gu": "서울특별시",
-          "notice_no": "2026-250",
-          "is_new": false
-        },
-        {
-          "title": "노량진재정비촉진지구 재정비촉진계획(노량진1구역, 노량진3구역)변경 결정 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612070004",
-          "date": "2026-11-26",
-          "gu": "서울특별시",
-          "notice_no": "2026-679",
-          "is_new": false
-        },
-        {
-          "title": "신금호2역세권(금호동2가 421-1번지 일원) 장기전세주택  도시정비형 재개발사업 정비계획 결정 및 정비구역 지정지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11200NTC202612010009",
-          "date": "2026-11-26",
-          "gu": "성동구",
-          "notice_no": "2026-666",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(강남구 청담동 124-19번지 일대 역세권 활성화사업 지구단위계획구역 지정 및 계획, 특별계획구역 지정 및 세부개발계획) 결정 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11680NTC202611260011",
-          "date": "2026-11-26",
-          "gu": "서울특별시",
-          "notice_no": "2026-667",
-          "is_new": false
-        },
-        {
-          "title": "도시관리계획(도시계획시설:도로, 학교) 변경(경미한 변경) 결정 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11440NTC202612010006",
-          "date": "2026-11-26",
-          "gu": "서울특별시",
-          "notice_no": "2026-190",
-          "is_new": false
-        },
-        {
-          "title": "망우동 509번지 일대 소규모주택정비 관리계획(모아타운 관리계획) 승인 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11260NTC202612030004",
-          "date": "2026-11-26",
-          "gu": "서울특별시",
-          "notice_no": "2026-671",
-          "is_new": false
-        },
-        {
-          "title": "사당5 주택재건축사업 정비구역 및 정비계획 (경미한)변경 결정 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11590NTC202612080010",
-          "date": "2026-11-26",
-          "gu": "서울특별시",
-          "notice_no": "2026-158",
-          "is_new": false
-        },
-        {
-          "title": "강일 도시개발구역 개발계획 변경, 실시계획 변경인가 및 지형도면 고시",
-          "url": "https://urban.seoul.go.kr/view/html/PMNU4030100001?noticeCode=11740NTC202612070009",
-          "date": "2026-11-26",
-          "gu": "서울특별시",
-          "notice_no": "2026-675",
-          "is_new": false
-        }
-      ],
-      "crawled_at": "2026-12-20"
+      "items": [],
+      "crawled_at": "2026-12-21"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-12-20",
+      "crawled_at": "2026-12-21",
       "items": [
+        {
+          "title": "도시관리계획(종로 주얼리 특정개발진흥지구) 결정(변경)(안) 및 전략환경영향평가서(초안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11110ANN202612180001&projCode=11110PPL202612180003&searchGubun=ing",
+          "date": "2026-12-18",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
         {
           "title": "도시관리계획(도시계획시설: 지하도로) 결정(안) 열람공고",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202612170001&projCode=11000PPL202612170003&searchGubun=ing",
@@ -1314,7 +1081,16 @@
           }
         ],
         "11380": [],
-        "11110": [],
+        "11110": [
+          {
+            "title": "도시관리계획(종로 주얼리 특정개발진흥지구) 결정(변경)(안) 및 전략환경영향평가서(초안) 열람공고",
+            "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11110ANN202612180001&projCode=11110PPL202612180003&searchGubun=ing",
+            "date": "2026-12-18",
+            "end_date": "",
+            "gu": "종로구",
+            "is_new": true
+          }
+        ],
         "11140": [
           {
             "title": "개발행위허가 제한지역 지정을 위한 열람공고 [신당청구 역세권 일대 지구단위계획구역 내 신당동 295-27일대 등 2개소 구역]",
@@ -1328,6 +1104,14 @@
         "11260": []
       },
       "all": [
+        {
+          "title": "도시관리계획(종로 주얼리 특정개발진흥지구) 결정(변경)(안) 및 전략환경영향평가서(초안) 열람공고",
+          "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11110ANN202612180001&projCode=11110PPL202612180003&searchGubun=ing",
+          "date": "2026-12-18",
+          "end_date": "",
+          "gu": "",
+          "is_new": true
+        },
         {
           "title": "도시관리계획(도시계획시설: 지하도로) 결정(안) 열람공고",
           "url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?announceCode=11000ANN202612170001&projCode=11000PPL202612170003&searchGubun=ing",
