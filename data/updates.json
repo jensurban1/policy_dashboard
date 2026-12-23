@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:07:06.432130+09:00",
+  "updated_at": "2026-12-24T08:55:54.673899+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -10,7 +10,7 @@
           "title": "[국토정책Brief 제1093호] 부동산정책과 시장참여자의 대응: 주택가격 상승기 행위자기반 시뮬레이션",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103050000&bid=0022&act=view&list_no=8073131",
           "date": "2026-12-21",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[국토정책Brief 제1092호] 외국인 밀집지역의 지역사회통합 실태와 촉진방안",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -203,21 +203,21 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "nars_report": {
       "name": "연구보고서",
       "org": "국회입법조사처",
       "list_url": "https://www.nars.go.kr/report/list.do?cmsCode=CM0043",
       "items": [],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "nars_research": {
       "name": "정책연구용역",
       "org": "국회입법조사처",
       "list_url": "https://www.nars.go.kr/report/list.do?cmsCode=CM0010",
       "items": [],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "seoul_press": {
       "name": "보도자료",
@@ -225,74 +225,186 @@
       "list_url": "https://www.seoul.go.kr/news/news_report.do",
       "items": [
         {
+          "title": "(자료제공) 서울시, ’27년 상반기 4급 이상 간부 전보 시행",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472818",
+          "date": "2026-12-23",
+          "dept": "인사과",
+          "is_new": true
+        },
+        {
+          "title": "서울시, 건설공사장 동영상 기록관리 우수사례 발표 및 시장표창 수여식 개최",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472816",
+          "date": "2026-12-23",
+          "dept": "지역건축안전센터",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고10시)(석간) 서울시, 내년 통합돌봄 예산 162% 늘린다… 25개 자치구 돌봄 격차 해소",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472796",
+          "date": "2026-12-23",
+          "dept": "통합돌봄과",
+          "is_new": true
+        },
+        {
+          "title": "더 활기 띤 서울의 밤… 한강·DDP 등 야간 명소 지하철 이용 증가율 전체의 2.6배",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472778",
+          "date": "2026-12-23",
+          "dept": "서울교통공사",
+          "is_new": true
+        },
+        {
+          "title": "한강 드론라이트쇼, 시민이 뽑은   '2026년 가장 큰 행복을 준 정책'",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472777",
+          "date": "2026-12-23",
+          "dept": "홍보담당관",
+          "is_new": true
+        },
+        {
+          "title": "서울윈터페스티벌 개막 후 광화문·청계천 야간 매출 19.1%, 생활인구 39.1% 늘었다",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472776",
+          "date": "2026-12-23",
+          "dept": "문화정책과",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고12시)  AI가 위기 감지, 드론이 구명튜브 투하… 서울시, 반포대교서 한강 구조체계 시연",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472775",
+          "date": "2026-12-23",
+          "dept": "미래한강본부",
+          "is_new": true
+        },
+        {
+          "title": "서울시 홍보대사와 어린이 가족이 함께한 ‘산타요정들의 나눔대작전’ 결실 성탄절 앞두고 모은 1,800만 원 중증장애 어린이 치료·재활 지원",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472774",
+          "date": "2026-12-23",
+          "dept": "홍보담당관",
+          "is_new": true
+        },
+        {
+          "title": "실무경험 쌓고 AI 배우고…서울시, 내년 '매력일자리' 3800명 선발",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472768",
+          "date": "2026-12-23",
+          "dept": "일자리정책과",
+          "is_new": true
+        },
+        {
+          "title": "서울시, 동부화물터미널 620세대·고덕강일 시니어 복합시설 건축심의 통과",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472767",
+          "date": "2026-12-23",
+          "dept": "건축기획과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울시, 성탄절·연말연시 인파 안전관리 총력… 중점관리지역 10곳 집중관리",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472766",
+          "date": "2026-12-23",
+          "dept": "재난안전예방과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울시, 전국 최초 ‘자활 맞춤지원 실무 매뉴얼’ 개발",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472765",
+          "date": "2026-12-23",
+          "dept": "자활지원과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) DDP 대한민국브랜드대상 대통령상 수상…서울의 대표 랜드마크로 자리매김",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472764",
+          "date": "2026-12-23",
+          "dept": "서울디자인재단",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울 청년취업사관학교 취업률 77% 돌파… 기업 200곳과 청년 맞춤형 일자리 연결",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472763",
+          "date": "2026-12-23",
+          "dept": "청년정책담당관",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고10시)(석간) 도시계획위원회 제16차 신속통합기획 수권분과위원회 개최결과",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472761",
+          "date": "2026-12-23",
+          "dept": "도시계획과",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고10시)(석간) 도시건축공동위원회 제13차 수권분과위원회 개최결과",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/472760",
+          "date": "2026-12-23",
+          "dept": "도시관리과",
+          "is_new": true
+        },
+        {
           "title": "서울시, 올 겨울방학엔 '하루 세 끼' 책임진다…'서울아이 든든한끼 2.0' 확대",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472712",
           "date": "2026-12-22",
           "dept": "아이돌봄담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, 장애인정책 평가 지자체 분야‘전국 1위’…17개 시·도 중 유일한 ‘우수’",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472711",
           "date": "2026-12-22",
           "dept": "장애인복지과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "멈췄던 '청년안심주택' 다시 시동… 서울시, 151세대 신규 승인 '제도개선 통했다'",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472710",
           "date": "2026-12-22",
           "dept": "청년주거과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "연령, 성별 불문 우리 동네 체력왕들의 뜨거운 도전…서울시 첫 강철체력왕 탄생",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472709",
           "date": "2026-12-22",
           "dept": "보건의료정책과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울시, 신혼부부 6만4천 가구 4,420억원 보증금 이자 지원… 협약은행에 '토스뱅크' 추가",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472708",
           "date": "2026-12-22",
           "dept": "청년주거과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고14시) 서울시·명동상인회 '줍깅' 나선다… 외국인 관광객 방문지 1위 명동 더 깨끗하게",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472707",
           "date": "2026-12-22",
           "dept": "생활환경과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "서울 2천 년 역사의 뿌리를 만나다… 한성백제박물관 상설전시실 재개관",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472706",
           "date": "2026-12-22",
           "dept": "한성백제박물관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "붉은 양의 해, 서울의 산과 공원에서 새해 첫 해맞이 하세요",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472705",
           "date": "2026-12-22",
           "dept": "공원여가사업과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "“올겨울 어디 가지?”… 스마트서울맵, 겨울 특색 장소 한눈에 보는 지도 공개",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472704",
           "date": "2026-12-22",
           "dept": "공간정보과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(엠바고10시)(기자설명회) 경로당 600곳 주민 개방부터 천만시민 마음진단까지… 서울시 _연결도시_ 본격 추진",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/472703",
           "date": "2026-12-22",
           "dept": "고독대응과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 5년간 봉사자 20만 9천 명 참여… 서울시자원봉사센터「내곁에 자원봉사」, 동네 돌봄을 바꾸다",
@@ -461,121 +573,9 @@
           "date": "2026-12-21",
           "dept": "서울역사편찬원",
           "is_new": false
-        },
-        {
-          "title": "동행센터 업무, 영상으로 쉽고 생생하게 배운다!",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472589",
-          "date": "2026-12-21",
-          "dept": "서울시복지재단",
-          "is_new": false
-        },
-        {
-          "title": "'손목닥터9988'로 걷는 서울… 걷기·건강생활실천율 10년 연속 1위에 역대 최고치 경신",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472588",
-          "date": "2026-12-20",
-          "dept": "건강관리과",
-          "is_new": false
-        },
-        {
-          "title": "서울의 밤을 바꾸려 밤새운 청년들…야간경제 해법 쏟아냈다",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472587",
-          "date": "2026-12-20",
-          "dept": "경제정책과",
-          "is_new": false
-        },
-        {
-          "title": "시민이 찾은 고지대 계단 ＇서울오르락＇ 3단계 대상지 공모 시작",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472586",
-          "date": "2026-12-20",
-          "dept": "균형발전정책과",
-          "is_new": false
-        },
-        {
-          "title": "'거지맵' 찾는 청년들…서울시X슬로우캘리 청년 맞춤형 9,900원 '든든 한끼' 선보인다",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472584",
-          "date": "2026-12-20",
-          "dept": "서울브랜드담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 신속통합기획 5년 노하우 담은 '신속통합기획 매뉴얼' 발간",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472583",
-          "date": "2026-12-20",
-          "dept": "신속통합기획과",
-          "is_new": false
-        },
-        {
-          "title": "저작권부터 계약종료·정산까지…서울시 권익보호지침에서 대응법 확인하세요",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472582",
-          "date": "2026-12-20",
-          "dept": "노동정책과",
-          "is_new": false
-        },
-        {
-          "title": "용산전자상가AI·ICT신산업거점조성을위한공공기여공영주차장설계자선정",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472581",
-          "date": "2026-12-20",
-          "dept": "미래공간담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울AI디지털배움터, 시민과 함께한  2026 AI 교육 성과 공유… 시민의 AI 일상화 앞당겨",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472580",
-          "date": "2026-12-20",
-          "dept": "서울AI재단",
-          "is_new": false
-        },
-        {
-          "title": "제4차 재정비 분과위원회 개최결과",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472579",
-          "date": "2026-12-20",
-          "dept": "도시계획과",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 19일(토) 제1회 서울 강철체력왕 선발대회 참석",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472519",
-          "date": "2026-12-19",
-          "dept": "언론담당관",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 18일(금) 서울광장 스케이트장 개장식 참석",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472516",
-          "date": "2026-12-18",
-          "dept": "언론담당관",
-          "is_new": false
-        },
-        {
-          "title": "시민 상담이 제도 개선으로...120다산콜재단, 올해 서울시 규제출폐안 41건 중 31.7_ 발굴",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472455",
-          "date": "2026-12-18",
-          "dept": "서울시120다산콜재단",
-          "is_new": false
-        },
-        {
-          "title": "멈춘 차량부터 도로 화재까지, 돌발상황 이제 AI가 지킨다! 서울시설공단, 올림픽대로 등 5곳에 _AI 돌발상황 감지시스템’도입",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472454",
-          "date": "2026-12-18",
-          "dept": "서울시설공단",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 시민생활 불편 해결 앞장선 현장민원‘내 지역 지킴이’표창 수여",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472453",
-          "date": "2026-12-18",
-          "dept": "시민감사옴부즈만위원회",
-          "is_new": false
-        },
-        {
-          "title": "한성에서 다시 만나는 백제의 금동관모·금동신발…재개관 기념한 또 하나의 기획전",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472452",
-          "date": "2026-12-18",
-          "dept": "한성백제박물관",
-          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -688,20 +688,20 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "ntfc": {
       "name": "결정고시(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4030100001",
       "items": [],
-      "crawled_at": "2026-12-23"
+      "crawled_at": "2026-12-24"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-12-23",
+      "crawled_at": "2026-12-24",
       "items": [],
       "by_gu": {
         "11680": [],
