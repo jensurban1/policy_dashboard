@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:05:50.728617+09:00",
+  "updated_at": "2026-12-31T09:49:01.326947+09:00",
   "sources": {
     "krihs_brief": {
       "name": "국토정책 Brief",
@@ -10,7 +10,7 @@
           "title": "[국토정책Brief 제1094호] AI 시대 스마트도시 정책·사업 개편 방향",
           "url": "https://www.krihs.re.kr/gallery.es?mid=a10103050000&bid=0022&act=view&list_no=8073912",
           "date": "2026-12-28",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[국토정책Brief 제1093호] 부동산정책과 시장참여자의 대응: 주택가격 상승기 행위자기반 시뮬레이션",
@@ -67,7 +67,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "krihs_working": {
       "name": "워킹페이퍼",
@@ -135,7 +135,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "krihs_article": {
       "name": "월간국토 Article",
@@ -143,67 +143,67 @@
       "list_url": "https://www.krihs.re.kr/krihsLibraryArticle/articleList.es?mid=a10103010000&pub_kind=1",
       "items": [
         {
-          "title": "[월간 국토] 2026년 11월(통권541호)",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986516",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[월간 국토] 2026년 12월(통권542호)",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036016",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[월간 국토] 2026년 11월(통권541호)_mobile",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986536",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[월간 국토] 2026년 12월(통권542호)_mobile",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036017",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[표지] 2026년 11월 \"갯골의 아침(경기 시흥시)\" (제13회 아름다운 우리 국토 사진공모전 수상작)",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986556",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[표지] 2026년 12월 \"갈대숲에 스며든 산책로(경기 시흥시)\" (제13회 아름다운 우리 국토 사진공모전 수상작)",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036036",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가?]",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986557",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[목차] 2026년 12월",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036037",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[목차] 2026년 11월",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986576",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[국토시론] 5극3특 국토정책을 위한 특구제도 개편방향",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036056",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[국토시론] 이동권과 끊김 없는 이동",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986596",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[특집 | 특구제도의 성과와 발전방향]",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036076",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 1] 교통약자 이동편의 정책의 현주소: 시설 중심 평가의 한계와 통행사슬의 공백",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986616",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[특집 | 특구제도의 성과와 발전방향 4] 규제자유특구의 성과와 제도개선 과제",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036077",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 2] 저상버스 정책, 도입에서 이용으로: 보급률 너머의 과제",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986636",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[특집 | 특구제도의 성과와 발전방향 1] 한국 특구제도의 회고와 전망",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036096",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 3] 철도 역사에서의 이동: 교통약자의 접근과 환승의 연속성",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986656",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[특집 | 특구제도의 성과와 발전방향 2] 경제특구의 성과와 초광역특구로의 진화: 지역산업 발전을 위한 경제특구의 기능과 역할",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036116",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         },
         {
-          "title": "[특집 | 교통약자를 위한 끊김 없는 이동은 가능한가? 5] 비도시지역 고령자의 이동: 자립형 이동을 중심으로",
-          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=1986657",
-          "date": "통권541호 (2026. 11.)",
-          "is_new": false
+          "title": "[특집 | 특구제도의 성과와 발전방향 3] 대학 기반 특구의 역할과 정책과제",
+          "url": "https://www.krihs.re.kr/gallery.es?mid=a10103010000&bid=0025&act=view&list_no=2036136",
+          "date": "통권542호 (2026. 12.)",
+          "is_new": true
         }
       ],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "nars_report": {
       "name": "연구보고서",
@@ -211,43 +211,43 @@
       "list_url": "https://www.nars.go.kr/report/list.do?cmsCode=CM0043",
       "items": [
         {
-          "title": "물가연동에 적극적인 소득세제, 불가능한가?",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50182",
+          "title": "미국 「인허가개혁법(BAAJA)」의  에너지·AI 인프라에 대한 환경 규제 완화와 국내 시사점",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50195",
+          "date": "2026-12-31",
+          "is_new": true
+        },
+        {
+          "title": "AI 전환 시대 소비자 집단피해구제제도의 개선방안",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50194",
+          "date": "2026-12-31",
+          "is_new": true
+        },
+        {
+          "title": "AI 대화 프롬프트의 비밀 보호와 접근의 균형",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50193",
+          "date": "2026-12-31",
+          "is_new": true
+        },
+        {
+          "title": "한국형 불평등 지수 고도화 Ⅲ -통계로 본 한국의 자산불평등-",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50187",
           "date": "2026-12-30",
           "is_new": true
         },
         {
-          "title": "공업용수 원가에 기후위기 대응 비용을 구분해 산정해야 -호남권 반도체 산업단지 사례를 중심으로",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50180",
+          "title": "한국형 불평등 지수 고도화 II-주요국의 행정데이터 거버넌스 체계 및 활용 사례-",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50186",
           "date": "2026-12-30",
           "is_new": true
         },
         {
-          "title": "스페인 총선 결과와 유럽 극우 확산의 영향",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50178",
-          "date": "2026-12-29",
+          "title": "한국형 불평등 지수 고도화 Ⅰ -지역불평등 완화를 위한 정주여건 개선 요인 분석 및 정책과제-",
+          "url": "https://www.nars.go.kr/report/view.do?nttId=50185",
+          "date": "2026-12-30",
           "is_new": true
-        },
-        {
-          "title": "해외 미디어 규제의 다양성에 대한 정치경제적 분석 : 국내 방송·OTT 통합미디어법 추진에 주는 시사점",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50176",
-          "date": "2026-12-29",
-          "is_new": false
-        },
-        {
-          "title": "글로벌 사우스 전략 경쟁과 동남아시아  : 미·중·일·유럽의 외교전략과 의회외교",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50174",
-          "date": "2026-12-29",
-          "is_new": false
-        },
-        {
-          "title": "국회의장직속 기본사회 자문위원회 공동주최 토론회- 기본사회 실현을 위한 기본교육의 의의와 정책방향",
-          "url": "https://www.nars.go.kr/report/view.do?nttId=50170",
-          "date": "2026-12-28",
-          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "nars_research": {
       "name": "정책연구용역",
@@ -291,7 +291,7 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "seoul_press": {
       "name": "보도자료",
@@ -299,10 +299,115 @@
       "list_url": "https://www.seoul.go.kr/news/news_report.do",
       "items": [
         {
+          "title": "(자료제공) 서울시, 서울경제진흥원 신임 대표이사에 이수연 前 서울시 경제실장 임명",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473174",
+          "date": "2026-12-31",
+          "dept": "경제정책과",
+          "is_new": true
+        },
+        {
+          "title": "(자료제공) 서울시, 31일(목) 1~5㎝ 눈 예보…제설 총력으로 시민 불편 최소화",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473165",
+          "date": "2026-12-31",
+          "dept": "도로관리과",
+          "is_new": true
+        },
+        {
+          "title": "(자료제공)서울시장 동정 - 오세훈 시장, 31일(목) 2026년 제야의 종 타종행사 참석",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473143",
+          "date": "2026-12-31",
+          "dept": "언론담당관",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고09시)(석간) 주택공급 중단의 시행착오 반복 않겠다… 서울시, '주택공급 20년 백서' 청와대·국토부에 전달",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473135",
+          "date": "2026-12-31",
+          "dept": "주거정비과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울 외국인 카드 소비 11조 원 돌파… 관광객 증가율의 2.3배, 곳곳서 '빵지순례'",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473133",
+          "date": "2026-12-31",
+          "dept": "관광정책과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) 서울시, 노후주택 집수리 최대 1,200만 원 보조…「온(穩)동네」 겨울호서 한눈에",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473132",
+          "date": "2026-12-31",
+          "dept": "모아주택과",
+          "is_new": true
+        },
+        {
+          "title": "(석간) ''삶의 질 높이고 행복의 양 늘려요'' 서울시, 신년맞이 서울꿈새김판 새 단장",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473131",
+          "date": "2026-12-31",
+          "dept": "홍보담당관",
+          "is_new": true
+        },
+        {
+          "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장 30일(수) 서울아레나 개관 대비 창동차량기지 방문",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473130",
+          "date": "2026-12-30",
+          "dept": "언론담당관",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고14시30분) 서울시, 국내 첫 영구임대 하계5단지 전국 최초 재정비 착공… '살고 싶은 임대주택' 시대 연다",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473123",
+          "date": "2026-12-30",
+          "dept": "공공주택과",
+          "is_new": true
+        },
+        {
+          "title": "(엠바고11시30분) 평생 갈고닦은 기술, 이제는 다음 세대로…서울시, '서울 명장' 5인 선정",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473121",
+          "date": "2026-12-30",
+          "dept": "뷰티패션산업과",
+          "is_new": true
+        },
+        {
+          "title": "(자료제공) 서울시, 2026년 시정 결산… '서울의 7개 결정적 순간' 발표",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473113",
+          "date": "2026-12-30",
+          "dept": "언론담당관",
+          "is_new": true
+        },
+        {
           "title": "(자료제공) 서울시 소방재난본부, 소방준감·소방정 인사발령",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/473099",
           "date": "2026-12-30",
           "dept": "소방재난본부",
+          "is_new": false
+        },
+        {
+          "title": "공공기관 153곳 옮겨도 수도권 집중 못 막았다… 서울연구원 174곳 추가 이전 실효성 따져야",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473079",
+          "date": "2026-12-30",
+          "dept": "서울연구원",
+          "is_new": true
+        },
+        {
+          "title": "서울시, ''AI가 흉내 낼 수 없는 비인지역량 평가한다''… 공정채용을 위한 '14대 혁신대책' 마련",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473078",
+          "date": "2026-12-30",
+          "dept": "인사과",
+          "is_new": true
+        },
+        {
+          "title": "서울형 타임스퀘어에 뜬 '해치×쥬만지 오픈월드', 새해 첫 '서울의 밤' 밝힌다",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473077",
+          "date": "2026-12-30",
+          "dept": "서울브랜드담당관",
+          "is_new": true
+        },
+        {
+          "title": "일상에 즐거움이 톡톡! 「서울플래너 2027」, 감성 굿즈로 재탄생",
+          "url": "https://www.seoul.go.kr/news/news_report.do#view/473076",
+          "date": "2026-12-30",
+          "dept": "총무과",
           "is_new": true
         },
         {
@@ -310,48 +415,41 @@
           "url": "https://www.seoul.go.kr/news/news_report.do#view/473075",
           "date": "2026-12-30",
           "dept": "공공주택과",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시 '외로움안녕120' 상담 10만 건 돌파… 응답자 94.4% 외로움 줄었다",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/473074",
           "date": "2026-12-30",
           "dept": "서울시복지재단",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울시·천주교 서울대교구, '2027 서울 세계청년대회' 특별전 개최 협력",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/473073",
           "date": "2026-12-30",
           "dept": "서울공예박물관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(석간) 서울역사박물관, 대표 유물 웹서비스 ‘서울역사컬렉션’ 오픈",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/473072",
           "date": "2026-12-30",
           "dept": "서울역사박물관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "(자료제공) 서울시장 사후동정 - 오세훈 시장, 29일(화) 명동관광특구 현장 방문 및 관광정책 간담회 참석",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/473084",
           "date": "2026-12-29",
           "dept": "언론담당관",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "혼인지원금 100만원부터 40·50대 낀세대 연금까지… 2027년 달라지는 서울생활",
           "url": "https://www.seoul.go.kr/news/news_report.do#view/473024",
           "date": "2026-12-29",
           "dept": "기획담당관",
-          "is_new": false
-        },
-        {
-          "title": "서울시민 주거면적 넓어지고 주택만족도 5년 내 최고…청년·신혼부부 개선 뚜렷",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/473023",
-          "date": "2026-12-29",
-          "dept": "부동산정책개발센터",
           "is_new": false
         },
         {
@@ -549,107 +647,9 @@
           "date": "2026-12-25",
           "dept": "생활환경과",
           "is_new": false
-        },
-        {
-          "title": "잠수교에서 즐긴 축제, 따뜻한 나눔으로 이어졌다…푸드트럭 기부금 역대 최대",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472920",
-          "date": "2026-12-25",
-          "dept": "미래한강본부",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 장애학생 박물관·미술관 관람 지원…올해 5,902명과 ‘특별한 동행’",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472919",
-          "date": "2026-12-25",
-          "dept": "박물관과",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 「은둔·거부가구 지원 업무 가이드북」제작",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472915",
-          "date": "2026-12-25",
-          "dept": "",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 강남 일원동·마포 성산동 1,587세대 공급…강남 단독주택지에 26층 아파트 허용",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472914",
-          "date": "2026-12-25",
-          "dept": "모아주택과",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 서울시, 성탄절 첫 한파주의보에 24시간 비상근무…취약계층 보호 강화",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472912",
-          "date": "2026-12-25",
-          "dept": "재난안전예방과",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 서울의 밤이 시민의 마음을 사로잡았다… 달라진 '서울시 10대 뉴스'",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472908",
-          "date": "2026-12-25",
-          "dept": "홍보담당관",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 성탄절 연휴 영하 13도 강추위 예보… 오 시장, 취약계층 보호·시민 안전관리 철저 지시",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472886",
-          "date": "2026-12-24",
-          "dept": "재난안전예방과",
-          "is_new": false
-        },
-        {
-          "title": "(엠바고10시)(석간) '크리스마스까지 3만 호' 시민 약속 지켰다…서울시, 올해 정비사업 3만 1,188호 착공",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472879",
-          "date": "2026-12-24",
-          "dept": "주거정비과",
-          "is_new": false
-        },
-        {
-          "title": "(자료제공) 오세훈 시장, 한강변 옥외전광판 빛공해… 시민 피해 방지 대책 마련 지시",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472863",
-          "date": "2026-12-24",
-          "dept": "도시경관담당관",
-          "is_new": false
-        },
-        {
-          "title": "크리스마스 연휴, 서울에서 즐기세요… 빛 축제부터 산타마을·한강 크리스마스 마켓까지",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472856",
-          "date": "2026-12-24",
-          "dept": "관광정책과",
-          "is_new": false
-        },
-        {
-          "title": "새해 종 울릴 올해를 빛낸 이웃…서울시, 제야의 종 타종인사 12인 발표",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472855",
-          "date": "2026-12-24",
-          "dept": "문화유산과",
-          "is_new": false
-        },
-        {
-          "title": "서울시, 원산지 거짓표시 등 김장재료 불법 유통 적발…형사입건 등 엄정 조치",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472854",
-          "date": "2026-12-24",
-          "dept": "안전수사과",
-          "is_new": false
-        },
-        {
-          "title": "예술로 마음을 잇다… 서울시복지재단·서울문화재단, ‘외로움 없는 서울’만들기 맞손",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472853",
-          "date": "2026-12-24",
-          "dept": "서울시복지재단",
-          "is_new": false
-        },
-        {
-          "title": "서울시설공단, 근로자 휴게시설 표준모델 마련해 시공사 지원",
-          "url": "https://www.seoul.go.kr/news/news_report.do#view/472851",
-          "date": "2026-12-24",
-          "dept": "서울시설공단",
-          "is_new": false
         }
       ],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "upmu": {
       "name": "업무자료 (법정계획/운영지침)",
@@ -762,20 +762,20 @@
           "is_new": false
         }
       ],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "ntfc": {
       "name": "결정고시(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4030100001",
       "items": [],
-      "crawled_at": "2026-12-30"
+      "crawled_at": "2026-12-31"
     },
     "wrtanc": {
       "name": "열람공고(안)",
       "org": "서울 도시계획포털",
       "list_url": "https://urban.seoul.go.kr/view/html/PMNU4010100001?searchGubun=ing",
-      "crawled_at": "2026-12-30",
+      "crawled_at": "2026-12-31",
       "items": [],
       "by_gu": {
         "11680": [],
